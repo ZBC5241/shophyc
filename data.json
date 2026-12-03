@@ -10,7 +10,7 @@
   "isToday": true,
   "lagDays": 0,
   "todayLabel": "12-03",
-  "fetchTime": "21:38",
+  "fetchTime": "21:51",
   "employees": [
    "李俊琪",
    "张梅B",
@@ -20,9 +20,9 @@
    "田蕊"
   ],
   "sourceFile": "华阳城门店毛利明细表-华为终端.xlsx",
-  "sourceRows": 87,
-  "dayRows": 37,
-  "generatedAt": "2026-12-03 21:38:40"
+  "sourceRows": 90,
+  "dayRows": 40,
+  "generatedAt": "2026-12-03 21:51:39"
  },
  "store": {
   "performance": {
@@ -1405,8 +1405,8 @@
     "王莹莹B",
     "高若彤"
    ],
-   "totalOrders": 37,
-   "totalGross": 7709.48
+   "totalOrders": 40,
+   "totalGross": 7944.48
   },
   "advices": [
    {
@@ -2026,6 +2026,60 @@
     },
     {
      "emp": "郑元坤C",
+     "product": "Cooyee华为PuraX View一体镜头膜",
+     "code": "XSCK26120300698",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 100.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 100.0,
+     "profit": 76.0,
+     "cost": 24.0,
+     "costRatio": 0.24,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "郑元坤C",
+     "product": "Cooyee华为mate90-90 Pro高清钢化膜",
+     "code": "XSCK26120300698",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 100.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 100.0,
+     "profit": 81.0,
+     "cost": 19.0,
+     "costRatio": 0.19,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "郑元坤C",
+     "product": "Cooyee华为mate90-90 pro一体镜头膜",
+     "code": "XSCK26120300698",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 100.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 100.0,
+     "profit": 78.0,
+     "cost": 22.0,
+     "costRatio": 0.22,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "郑元坤C",
      "product": "DEVIA智能机(105*180mm)Ultra基础款TPU高清防爆膜",
      "code": "XSCK26120300670",
      "channel": "自然客流",
@@ -2115,7 +2169,7 @@
      "isBundle": true
     }
    ],
-   "totalAmount": 41030.020000000004,
+   "totalAmount": 41330.020000000004,
    "patterns": [
     {
      "name": "张梅B",
@@ -3307,6 +3361,57 @@
     "phone": "181****7671"
    },
    {
+    "date": "2026-12-03",
+    "name": "Cooyee华为PuraX View一体镜头膜",
+    "qty": 1.0,
+    "origPrice": 100.0,
+    "discPrice": 0.0,
+    "amount": 100.0,
+    "profit": 76.0,
+    "gpr": 0.76,
+    "so": "",
+    "cost": 24.0,
+    "emp": "郑元坤C",
+    "sku": "15.001.003.071",
+    "code": "LS028100472612020020",
+    "member": "罗勃勃",
+    "phone": "133****1037"
+   },
+   {
+    "date": "2026-12-03",
+    "name": "Cooyee华为mate90-90 Pro高清钢化膜",
+    "qty": 1.0,
+    "origPrice": 100.0,
+    "discPrice": 0.0,
+    "amount": 100.0,
+    "profit": 81.0,
+    "gpr": 0.81,
+    "so": "",
+    "cost": 19.0,
+    "emp": "郑元坤C",
+    "sku": "15.001.003.084",
+    "code": "LS028100472612020020",
+    "member": "罗勃勃",
+    "phone": "133****1037"
+   },
+   {
+    "date": "2026-12-03",
+    "name": "Cooyee华为mate90-90 pro一体镜头膜",
+    "qty": 1.0,
+    "origPrice": 100.0,
+    "discPrice": 0.0,
+    "amount": 100.0,
+    "profit": 78.0,
+    "gpr": 0.78,
+    "so": "",
+    "cost": 22.0,
+    "emp": "郑元坤C",
+    "sku": "15.001.003.086",
+    "code": "LS028100472612020020",
+    "member": "罗勃勃",
+    "phone": "133****1037"
+   },
+   {
     "date": "2026-12-02",
     "name": "199贴膜套包",
     "qty": 1.0,
@@ -3455,9 +3560,9 @@
     "cost": 18.99,
     "emp": "乔玉宇",
     "sku": "15.001.003.014",
-    "code": "LS028100472612010019",
-    "member": "余篇勇",
-    "phone": "139****5913"
+    "code": "LS028100472612010009",
+    "member": "郭正存",
+    "phone": "189****3660"
    },
    {
     "date": "2026-12-01",
@@ -3540,9 +3645,9 @@
     "cost": 18.99,
     "emp": "乔玉宇",
     "sku": "15.001.003.014",
-    "code": "LS028100472612010019",
-    "member": "余篇勇",
-    "phone": "139****5913"
+    "code": "LS028100472612010009",
+    "member": "郭正存",
+    "phone": "189****3660"
    }
   ]
  },
@@ -4101,6 +4206,51 @@
    "cost": 0.0,
    "gpr": null,
    "cat": "其他"
+  },
+  {
+   "code": "XSCK26120300698",
+   "type": "贴膜",
+   "emp": "郑元坤C",
+   "product": "Cooyee华为PuraX View一体镜头膜",
+   "sku": "15.001.003.071",
+   "qty": 1.0,
+   "origPrice": 100.0,
+   "discPrice": 0.0,
+   "amount": 100.0,
+   "profit": 76.0,
+   "cost": 24.0,
+   "gpr": 0.76,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120300698",
+   "type": "贴膜",
+   "emp": "郑元坤C",
+   "product": "Cooyee华为mate90-90 Pro高清钢化膜",
+   "sku": "15.001.003.084",
+   "qty": 1.0,
+   "origPrice": 100.0,
+   "discPrice": 0.0,
+   "amount": 100.0,
+   "profit": 81.0,
+   "cost": 19.0,
+   "gpr": 0.81,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120300698",
+   "type": "贴膜",
+   "emp": "郑元坤C",
+   "product": "Cooyee华为mate90-90 pro一体镜头膜",
+   "sku": "15.001.003.086",
+   "qty": 1.0,
+   "origPrice": 100.0,
+   "discPrice": 0.0,
+   "amount": 100.0,
+   "profit": 78.0,
+   "cost": 22.0,
+   "gpr": 0.78,
+   "cat": "增值"
   }
  ],
  "qudao": {
