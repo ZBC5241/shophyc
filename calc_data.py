@@ -20,6 +20,7 @@
 """
 import sys, os, re, json, csv, datetime, argparse, calendar
 import openpyxl
+from hyc_taskmap import norm_name  # 业务员旧名→底表名（张梅B→张梅），SUMIFS 判定名必须与明细行对齐
 
 # ---------- 明细列（与用友云导出、XS/RXS 完全一致的 19 列） ----------
 # Excel 列字母 -> 0-based 下标
@@ -349,7 +350,10 @@ def load_manual(xlsx):
 
 # ============================ 复算：业绩考核 ============================
 def calc_perf(xs, name, task):
-    P = ("P", name)
+    # 【18号 2026-11-13 修复】明细行已在 load_xlsx 被 norm_name 归一成底表名（张梅B→张梅），
+    # 但 PEOPLE_ORDER/任务名单仍带 B（底表月度任务未去 B），故 SUMIFS 判定名也必须归一，
+    # 否则张梅B/王莹莹B 两人整片被漏算（实测毛利差 ¥52,829.64）。键名/任务/绩效查表仍用原 name。
+    P = ("P", norm_name(name))
     毛利 = sumifs(xs, "N", P)
     手机 = sumifs(xs, "I", P, ("D", "01手机"))
     PC = sumifs(xs, "I", P, ("D", "05电脑"))
@@ -422,7 +426,7 @@ def build_details(xs):
 
 # ============================ 复算：全科生 / 增值 ============================
 def calc_qcs(xs, name, task, perf, lehui, taili, targets):
-    P = ("P", name)
+    P = ("P", norm_name(name))  # 同 calc_perf：判定名归一，对齐已归一的明细行
     手机 = perf["手机"]["done"]
     智慧办公 = perf["智慧办公"]["done"]
     穿戴 = perf["穿戴"]["done"]
@@ -491,7 +495,7 @@ def calc_qcs(xs, name, task, perf, lehui, taili, targets):
 
 # ============================ 复算：当日达成 ============================
 def calc_daily(rxs, name, labels):
-    P = ("P", name)
+    P = ("P", norm_name(name))  # 同 calc_perf：判定名归一，对齐已归一的当日明细行
     # 严格对齐《华阳城销售》sheet「今日达成」区块(行28-33)的 SUMIFS 公式：
     #   增值=毛利列且(分类∈{*增值*,*运营商*})；会员=星联*（底表 H31:H36 改为 RXS!G 含「星联*」）；
     #   贴膜=*膜*&毛利>0+贴膜套包+会员；滞销=KHJX_SKU数组；星联会员=星联*（底表 M30 与 H30 同公式）

@@ -407,8 +407,10 @@ def main():
     assert n_rxs == len(rows_today), f"RXS 行数不符: {n_rxs} vs {len(rows_today)}"
     print(f"✓ RXS 已同步: {n_rxs} 行（{data_max} 当日流水）")
     aa = wb2["华阳城销售"]["AA15"].value
-    # 普通公式 .value 是 str（无 .text）；数组公式才是 ArrayFormula 对象。统一按字符串判定。
-    assert aa is not None and "SUMIFS" in str(aa), "AA15公式丢失"
+    # 【18号 2026-12-05】数组公式在 openpyxl 里是 ArrayFormula 对象，str() 不含公式文本，
+    # 会误判「AA15公式丢失」导致写XS软失败；统一取 .text 再校验。
+    aa_text = getattr(aa, "text", aa)
+    assert aa_text is not None and "SUMIFS" in str(aa_text), "AA15公式丢失"
     cf_count = sum(
         len(re.findall(r"<conditionalFormatting", z.read(f).decode("utf-8", "ignore")))
         for z in [zipfile.ZipFile(target)]

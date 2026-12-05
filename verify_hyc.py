@@ -76,7 +76,12 @@ def main():
             continue
         seen.add(key)
         n_rows += 1
-        who = hyc_taskmap.norm_name(r[15])   # 【18号 2026-11-12】旧名带B → 底表新名
+        # 【18号 2026-11-13 修】底表现已统一为带B名（张梅B/王莹莹B），明细导出也是带B，
+        # 故直接用原始名入桶即可对齐底表名单与 data.json 键名；norm_name 仅作兜底
+        # （防明细已去B、底表仍带B的极端情况），避免名字对不上整片漏算、误报不一致。
+        who = hyc_taskmap.norm_name(r[15])
+        if who not in agg:
+            who = str(r[15] or "").strip()
         if who not in agg:
             continue
         cat = str(r[3] or "").strip()
