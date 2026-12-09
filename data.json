@@ -10,7 +10,7 @@
   "isToday": true,
   "lagDays": 0,
   "todayLabel": "12-09",
-  "fetchTime": "20:39",
+  "fetchTime": "21:09",
   "employees": [
    "张梅",
    "李俊琪",
@@ -19,17 +19,17 @@
    "田蕊"
   ],
   "sourceFile": "华阳城门店毛利明细表-华为终端.xlsx",
-  "sourceRows": 281,
-  "dayRows": 34,
-  "generatedAt": "2026-12-09 20:39:15"
+  "sourceRows": 300,
+  "dayRows": 53,
+  "generatedAt": "2026-12-09 21:09:07"
  },
  "store": {
   "performance": {
    "毛利": {
     "task": 280000.0,
-    "done": 103792.54,
-    "gap": -176207.46000000002,
-    "rate": 0.37068764285714284
+    "done": 103576.45,
+    "gap": -176423.55,
+    "rate": 0.3699158928571428
    },
    "手机": {
     "task": 220.0,
@@ -81,11 +81,11 @@
    },
    "销额": {
     "task": 2100000.0,
-    "done": 885110.02,
-    "gap": -1214889.98,
-    "rate": 0.4214809619047619
+    "done": 885550.02,
+    "gap": -1214449.98,
+    "rate": 0.42169048571428575
    },
-   "绩效": 28.7874906
+   "绩效": 28.854273
   },
   "qcs": {
    "合约": {
@@ -108,9 +108,9 @@
     "target": 0.25
    },
    "贴膜率": {
-    "orders": 95.0,
-    "gap": 52.0,
-    "rate": 0.8050847457627118,
+    "orders": 100.0,
+    "gap": 57.0,
+    "rate": 0.847457627118644,
     "target": 0.5
    },
    "考核机型": {
@@ -130,15 +130,15 @@
    },
    "增值": {
     "task": 83000.0,
-    "done": 23552.36,
-    "gap": -59447.64,
-    "rate": 0.2837633734939759
+    "done": 23336.27,
+    "gap": -59663.729999999996,
+    "rate": 0.2811598795180723
    },
    "健康度": {
     "coupon": 17120.67,
-    "ratio": 0.16495087219177793,
-    "grossMargin": 0.11726512823795622,
-    "增值率": 0.026609528157866748
+    "ratio": 0.16529500673174258,
+    "grossMargin": 0.1169628453060167,
+    "增值率": 0.02635228894241344
    },
    "星联会员": {
     "优享": 17.0,
@@ -148,23 +148,23 @@
   },
   "dailyDone": {
    "手机": 6.0,
-   "毛利": 6704.23,
-   "增值": 1166.71,
+   "毛利": 6488.139999999999,
+   "增值": 950.62,
    "智慧办公": 0.0,
    "音频穿戴": 3.0,
    "HD": 0.0,
    "会员": 0.0,
    "回收": 0.0,
-   "贴膜": 5.0,
+   "贴膜": 10.0,
    "合约": 1,
    "滞销": 0.0,
    "星联会员": 0.0,
-   "销额": 65056.0
+   "销额": 65496.0
   },
   "dailyGap": {
    "手机": 10.0,
-   "毛利": 9376.0,
-   "增值": 3148.0,
+   "毛利": 9364.0,
+   "增值": 3135.0,
    "智慧办公": 4.0,
    "音频穿戴": 8.0,
    "HD": 2.0,
@@ -334,9 +334,9 @@
    "performance": {
     "毛利": {
      "task": 70000.0,
-     "done": 38706.87999999999,
-     "gap": -31293.12000000001,
-     "rate": 0.5529554285714284
+     "done": 38573.03999999999,
+     "gap": -31426.960000000006,
+     "rate": 0.5510434285714285
     },
     "手机": {
      "task": 55.0,
@@ -392,7 +392,7 @@
      "gap": -172095.95,
      "rate": 0.6721981904761904
     },
-    "绩效": 54.452457
+    "绩效": 54.263864
    },
    "qcs": {
     "合约": {
@@ -437,15 +437,15 @@
     },
     "增值": {
      "task": 22000.0,
-     "done": 8488.33,
-     "gap": -13511.67,
-     "rate": 0.3858331818181818
+     "done": 8354.49,
+     "gap": -13645.51,
+     "rate": 0.3797495454545454
     },
     "健康度": {
      "coupon": 4776.75,
-     "ratio": 0.12340829330599627,
-     "grossMargin": 0.10968103086377158,
-     "增值率": 0.02405279848729421
+     "ratio": 0.12383649305317913,
+     "grossMargin": 0.10930177763615916,
+     "增值率": 0.023673545259681773
     },
     "星联会员": {
      "优享": 6.0,
@@ -455,8 +455,8 @@
    },
    "dailyDone": {
     "手机": 4.0,
-    "毛利": 5427.799999999999,
-    "增值": 985.7,
+    "毛利": 5293.959999999999,
+    "增值": 851.86,
     "智慧办公": 0.0,
     "音频穿戴": 1.0,
     "HD": 0.0,
@@ -470,8 +470,8 @@
    },
    "dailyGap": {
     "手机": 2.0,
-    "毛利": 1648.0,
-    "增值": 712.0,
+    "毛利": 1655.0,
+    "增值": 719.0,
     "智慧办公": 1.0,
     "音频穿戴": 2.0,
     "HD": 1.0,
@@ -487,9 +487,9 @@
    "performance": {
     "毛利": {
      "task": 70000.0,
-     "done": 10990.390000000001,
-     "gap": -59009.61,
-     "rate": 0.15700557142857144
+     "done": 11361.2,
+     "gap": -58638.8,
+     "rate": 0.16230285714285717
     },
     "手机": {
      "task": 55.0,
@@ -541,11 +541,11 @@
     },
     "销额": {
      "task": 525000.0,
-     "done": 87076.02,
-     "gap": -437923.98,
-     "rate": 0.16585908571428573
+     "done": 87516.02,
+     "gap": -437483.98,
+     "rate": 0.16669718095238095
     },
-    "绩效": 28.226103
+    "绩效": 28.748608
    },
    "qcs": {
     "合约": {
@@ -568,9 +568,9 @@
      "target": 0.25
     },
     "贴膜率": {
-     "orders": 22.0,
-     "gap": 13.0,
-     "rate": 1.2941176470588236,
+     "orders": 27.0,
+     "gap": 18.0,
+     "rate": 1.588235294117647,
      "target": 0.5
     },
     "考核机型": {
@@ -590,15 +590,15 @@
     },
     "增值": {
      "task": 22000.0,
-     "done": 3181.94,
-     "gap": -18818.06,
-     "rate": 0.14463363636363635
+     "done": 3552.7500000000005,
+     "gap": -18447.25,
+     "rate": 0.1614886363636364
     },
     "健康度": {
      "coupon": 3853.9700000000003,
-     "ratio": 0.35066726476494464,
-     "grossMargin": 0.12621603513803226,
-     "增值率": 0.036542092759866605
+     "ratio": 0.3392220892159279,
+     "grossMargin": 0.12981851779822712,
+     "增值率": 0.04059542470052912
     },
     "星联会员": {
      "优享": 1.0,
@@ -608,23 +608,23 @@
    },
    "dailyDone": {
     "手机": 1.0,
-    "毛利": 595.32,
-    "增值": 0.0,
+    "毛利": 966.13,
+    "增值": 370.81,
     "智慧办公": 0.0,
     "音频穿戴": 1.0,
     "HD": 0.0,
     "会员": 0.0,
     "回收": 0.0,
-    "贴膜": 0.0,
+    "贴膜": 5.0,
     "合约": 0,
     "滞销": 0.0,
     "星联会员": 0.0,
-    "销额": 5387.0
+    "销额": 5827.0
    },
    "dailyGap": {
     "手机": 3.0,
-    "毛利": 3106.0,
-    "增值": 991.0,
+    "毛利": 3087.0,
+    "增值": 971.0,
     "智慧办公": 1.0,
     "音频穿戴": 2.0,
     "HD": 1.0,
@@ -793,8 +793,8 @@
    "performance": {
     "毛利": {
      "task": 0.0,
-     "done": 1876.9499999999998,
-     "gap": 1876.9499999999998,
+     "done": 1423.8899999999996,
+     "gap": 1423.8899999999996,
      "rate": null
     },
     "手机": {
@@ -896,15 +896,15 @@
     },
     "增值": {
      "task": 0.0,
-     "done": 317.84999999999997,
-     "gap": 317.84999999999997,
+     "done": -135.21000000000004,
+     "gap": -135.21000000000004,
      "rate": null
     },
     "健康度": {
      "coupon": 700.0,
-     "ratio": 0.3729454700444871,
-     "grossMargin": 0.129222920639729,
-     "增值率": 0.021883111071332676
+     "ratio": 0.49161100927740214,
+     "grossMargin": 0.0980309675109639,
+     "增值率": -0.009308842057432412
     },
     "星联会员": {
      "优享": 0.0,
@@ -914,8 +914,8 @@
    },
    "dailyDone": {
     "手机": 0.0,
-    "毛利": -222.9,
-    "增值": 0.0,
+    "毛利": -675.96,
+    "增值": -453.06,
     "智慧办公": 0.0,
     "音频穿戴": 0.0,
     "HD": 0.0,
@@ -1057,11 +1057,11 @@
   "people": [
    {
     "name": "李俊琪",
-    "score": 0.5336443506493506,
+    "score": 0.5314716233766233,
     "毛利": {
-     "done": 38706.87999999999,
+     "done": 38573.03999999999,
      "task": 70000.0,
-     "rate": 0.5529554285714284
+     "rate": 0.5510434285714285
     },
     "手机": {
      "done": 33.0,
@@ -1069,12 +1069,12 @@
      "rate": 0.6
     },
     "增值": {
-     "done": 8488.33,
+     "done": 8354.49,
      "task": 22000.0,
-     "rate": 0.3858331818181818
+     "rate": 0.3797495454545454
     },
-    "毛利率": 0.10968103086377158,
-    "券占比": 0.12340829330599627,
+    "毛利率": 0.10930177763615916,
+    "券占比": 0.12383649305317913,
     "strong": [
      "手机",
      "平板"
@@ -1084,7 +1084,7 @@
      "音频",
      "HD 智慧屏"
     ],
-    "todayGross": 5427.799999999999,
+    "todayGross": 5293.959999999999,
     "todayPhone": 4.0,
     "rank": 1,
     "level": "good"
@@ -1157,11 +1157,11 @@
    },
    {
     "name": "郑元坤C",
-    "score": 0.16742951298701297,
+    "score": 0.17344915584415588,
     "毛利": {
-     "done": 10990.390000000001,
+     "done": 11361.2,
      "task": 70000.0,
-     "rate": 0.15700557142857144
+     "rate": 0.16230285714285717
     },
     "手机": {
      "done": 11.0,
@@ -1169,12 +1169,12 @@
      "rate": 0.2
     },
     "增值": {
-     "done": 3181.94,
+     "done": 3552.7500000000005,
      "task": 22000.0,
-     "rate": 0.14463363636363635
+     "rate": 0.1614886363636364
     },
-    "毛利率": 0.12621603513803226,
-    "券占比": 0.35066726476494464,
+    "毛利率": 0.12981851779822712,
+    "券占比": 0.3392220892159279,
     "strong": [
      "平板"
     ],
@@ -1183,7 +1183,7 @@
      "音频",
      "HD 智慧屏"
     ],
-    "todayGross": 595.32,
+    "todayGross": 966.13,
     "todayPhone": 1.0,
     "rank": 4,
     "level": "danger"
@@ -1193,8 +1193,13 @@
    "sold": [
     {
      "name": "李俊琪",
-     "orders": 11,
-     "gross": 5427.799999999999
+     "orders": 14,
+     "gross": 5293.959999999999
+    },
+    {
+     "name": "郑元坤C",
+     "orders": 5,
+     "gross": 966.13
     },
     {
      "name": "乔玉宇",
@@ -1202,21 +1207,16 @@
      "gross": 904.01
     },
     {
-     "name": "郑元坤C",
-     "orders": 2,
-     "gross": 595.32
-    },
-    {
      "name": "田蕊",
-     "orders": 1,
-     "gross": -222.9
+     "orders": 14,
+     "gross": -675.96
     }
    ],
    "idle": [
     "张梅"
    ],
-   "totalOrders": 34,
-   "totalGross": 6704.23
+   "totalOrders": 53,
+   "totalGross": 6488.139999999999
   },
   "advices": [
    {
@@ -1823,6 +1823,60 @@
      "isBundle": true
     },
     {
+     "emp": "李俊琪",
+     "product": "Cooyee华为P70/P80/P90pro高清钢化膜",
+     "code": "XSCK26120900623",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -38.0,
+     "cost": 38.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "李俊琪",
+     "product": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+     "code": "XSCK26120900623",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -23.96,
+     "cost": 23.96,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "李俊琪",
+     "product": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+     "code": "XSCK26120900627",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -71.88,
+     "cost": 71.88,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": false
+    },
+    {
      "emp": "田蕊",
      "product": "华为 PuraX Max 磁吸支架保护壳 Hope ACC-PuCase  白",
      "code": "XSCK26120900439",
@@ -1839,6 +1893,240 @@
      "cat": "其他",
      "isReturn": false,
      "isBundle": false
+    },
+    {
+     "emp": "田蕊",
+     "product": "COOYEE 华为Mate70 pro-Mate70 pro+ 一体镜头膜 带定位器",
+     "code": "XSCK26120900601",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -71.17,
+     "cost": 71.17,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": false
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为 Mate Xt2高清钢化膜",
+     "code": "XSCK26120900607",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -38.0,
+     "cost": 38.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为mate90-90 pro一体镜头膜",
+     "code": "XSCK26120900607",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -22.0,
+     "cost": 22.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为Pura90Pro铝合金镜头膜 黑色 带定位器",
+     "code": "XSCK26120900614",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -26.0,
+     "cost": 26.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为PuraX View一体镜头膜",
+     "code": "XSCK26120900614",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -24.0,
+     "cost": 24.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为mate90-90 pro一体镜头膜",
+     "code": "XSCK26120900614",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -44.0,
+     "cost": 44.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为P90 proMax高清钢化膜",
+     "code": "XSCK26120900616",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -18.99,
+     "cost": 18.99,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为Pura X MAX前屏高清钢化膜",
+     "code": "XSCK26120900616",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -43.96,
+     "cost": 43.96,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为Nova16一体镜头膜",
+     "code": "XSCK26120900616",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -24.0,
+     "cost": 24.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为P70/P80/P90pro高清钢化膜",
+     "code": "XSCK26120900620",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -38.0,
+     "cost": 38.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为Pura X MAX前屏高清钢化膜",
+     "code": "XSCK26120900620",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -21.98,
+     "cost": 21.98,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为Nova14/15/16高清钢化膜",
+     "code": "XSCK26120900637",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -57.0,
+     "cost": 57.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+     "code": "XSCK26120900637",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -23.96,
+     "cost": 23.96,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
     },
     {
      "emp": "郑元坤C",
@@ -1875,19 +2163,73 @@
      "cat": "手机",
      "isReturn": false,
      "isBundle": false
+    },
+    {
+     "emp": "郑元坤C",
+     "product": "MOCOLL 铂金1 系列 HUAWEI 2.5D高清全屏钢化玻璃膜-Mate80 Pro max/RS 黑色",
+     "code": "XSCK26120900649",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 300.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 300.0,
+     "profit": 252.0,
+     "cost": 48.0,
+     "costRatio": 0.16,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "郑元坤C",
+     "product": "Cooyee华为Nova15 Pro/Ultra高清钢化膜",
+     "code": "XSCK26120900652",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 100.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 100.0,
+     "profit": 81.01,
+     "cost": 18.99,
+     "costRatio": 0.18989999999999999,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": false
+    },
+    {
+     "emp": "郑元坤C",
+     "product": "DEVIA智能机(105*180mm)Ultra基础款TPU高清防爆膜",
+     "code": "XSCK26120900649",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 40.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 40.0,
+     "profit": 37.8,
+     "cost": 2.2,
+     "costRatio": 0.05500000000000001,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
     }
    ],
-   "totalAmount": 65056.0,
+   "totalAmount": 65496.0,
    "patterns": [
     {
      "name": "李俊琪",
      "badge": "达标",
      "badgeColor": "var(--red)",
-     "orders": 50,
-     "avgPrice": 7058.081,
-     "bundleRate": 0.3,
+     "orders": 52,
+     "avgPrice": 6786.616346153846,
+     "bundleRate": 0.3076923076923077,
      "avgDiscount": 0.04683691248529637,
-     "todayOrders": 11,
+     "todayOrders": 14,
      "action": "成交模式健康，保持节奏"
     },
     {
@@ -1916,12 +2258,12 @@
      "name": "郑元坤C",
      "badge": "落后",
      "badgeColor": "var(--green)",
-     "orders": 31,
-     "avgPrice": 2808.903870967742,
-     "bundleRate": 0.3225806451612903,
+     "orders": 33,
+     "avgPrice": 2652.000606060606,
+     "bundleRate": 0.3333333333333333,
      "avgDiscount": 0.06678379757996958,
-     "todayOrders": 2,
-     "action": "客单价 2809 元偏低，多推中高端机型提升毛利；平均折扣 7%，注意控制让利节奏"
+     "todayOrders": 5,
+     "action": "客单价 2652 元偏低，多推中高端机型提升毛利；平均折扣 7%，注意控制让利节奏"
     }
    ],
    "issues": [
@@ -2993,9 +3335,9 @@
     "cost": 15470.0,
     "emp": "李俊琪",
     "sku": "01.001.095.002.007",
-    "code": "LS028100472612040012",
-    "member": "王女士",
-    "phone": "138****8737"
+    "code": "LS028100472611280002",
+    "member": "杨子酉",
+    "phone": "137****1069"
    },
    {
     "date": "2026-12-04",
@@ -3197,9 +3539,9 @@
     "cost": 15470.0,
     "emp": "李俊琪",
     "sku": "01.001.095.002.007",
-    "code": "LS028100472612040012",
-    "member": "王女士",
-    "phone": "138****8737"
+    "code": "LS028100472611280002",
+    "member": "杨子酉",
+    "phone": "137****1069"
    },
    {
     "date": "2026-12-04",
@@ -4991,6 +5333,326 @@
     "phone": "189****7731"
    },
    {
+    "date": "2026-12-09",
+    "name": "COOYEE 华为Mate70 pro-Mate70 pro+ 一体镜头膜 带定位器",
+    "qty": 3.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -71.17,
+    "gpr": null,
+    "so": "",
+    "cost": 71.17,
+    "emp": "田蕊",
+    "sku": "09.999.009.081",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为 Mate Xt2高清钢化膜",
+    "qty": 2.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -38.0,
+    "gpr": null,
+    "so": "",
+    "cost": 38.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.072",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为mate90-90 pro一体镜头膜",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -22.0,
+    "gpr": null,
+    "so": "",
+    "cost": 22.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.086",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Pura90Pro铝合金镜头膜 黑色 带定位器",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -26.0,
+    "gpr": null,
+    "so": "",
+    "cost": 26.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.041",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为PuraX View一体镜头膜",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -24.0,
+    "gpr": null,
+    "so": "",
+    "cost": 24.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.071",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为mate90-90 pro一体镜头膜",
+    "qty": 2.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -44.0,
+    "gpr": null,
+    "so": "",
+    "cost": 44.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.086",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为P90 proMax高清钢化膜",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -18.99,
+    "gpr": null,
+    "so": "",
+    "cost": 18.99,
+    "emp": "田蕊",
+    "sku": "15.001.003.040",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Pura X MAX前屏高清钢化膜",
+    "qty": 2.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -43.96,
+    "gpr": null,
+    "so": "",
+    "cost": 43.96,
+    "emp": "田蕊",
+    "sku": "15.001.003.045",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Nova16一体镜头膜",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -24.0,
+    "gpr": null,
+    "so": "",
+    "cost": 24.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.052",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为P70/P80/P90pro高清钢化膜",
+    "qty": 2.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -38.0,
+    "gpr": null,
+    "so": "",
+    "cost": 38.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.039",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Pura X MAX前屏高清钢化膜",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -21.98,
+    "gpr": null,
+    "so": "",
+    "cost": 21.98,
+    "emp": "田蕊",
+    "sku": "15.001.003.045",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为P70/P80/P90pro高清钢化膜",
+    "qty": 2.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -38.0,
+    "gpr": null,
+    "so": "",
+    "cost": 38.0,
+    "emp": "李俊琪",
+    "sku": "15.001.003.039",
+    "code": "LS028100472612090012",
+    "member": "高晨宇",
+    "phone": "186****3023"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -23.96,
+    "gpr": null,
+    "so": "",
+    "cost": 23.96,
+    "emp": "李俊琪",
+    "sku": "15.001.003.046",
+    "code": "LS028100472612090012",
+    "member": "高晨宇",
+    "phone": "186****3023"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+    "qty": 3.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -71.88,
+    "gpr": null,
+    "so": "",
+    "cost": 71.88,
+    "emp": "李俊琪",
+    "sku": "15.001.003.046",
+    "code": "LS028100472612090012",
+    "member": "高晨宇",
+    "phone": "186****3023"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Nova14/15/16高清钢化膜",
+    "qty": 3.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -57.0,
+    "gpr": null,
+    "so": "",
+    "cost": 57.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.013",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -23.96,
+    "gpr": null,
+    "so": "",
+    "cost": 23.96,
+    "emp": "田蕊",
+    "sku": "15.001.003.046",
+    "code": "LS028100472612090014",
+    "member": "赵红利",
+    "phone": "152****3221"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "MOCOLL 铂金1 系列 HUAWEI 2.5D高清全屏钢化玻璃膜-Mate80 Pro max/RS 黑色",
+    "qty": 3.0,
+    "origPrice": 300.0,
+    "discPrice": 0.0,
+    "amount": 300.0,
+    "profit": 252.0,
+    "gpr": 0.84,
+    "so": "",
+    "cost": 48.0,
+    "emp": "郑元坤C",
+    "sku": "15.001.003.062"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "DEVIA智能机(105*180mm)Ultra基础款TPU高清防爆膜",
+    "qty": 1.0,
+    "origPrice": 40.0,
+    "discPrice": 0.0,
+    "amount": 40.0,
+    "profit": 37.8,
+    "gpr": 0.945,
+    "so": "",
+    "cost": 2.2,
+    "emp": "郑元坤C",
+    "sku": "15.001.003.069",
+    "code": "LS028100472612090029",
+    "member": "徐世华",
+    "phone": "135****4255"
+   },
+   {
+    "date": "2026-12-09",
+    "name": "Cooyee华为Nova15 Pro/Ultra高清钢化膜",
+    "qty": 1.0,
+    "origPrice": 100.0,
+    "discPrice": 0.0,
+    "amount": 100.0,
+    "profit": 81.01,
+    "gpr": 0.8101,
+    "so": "",
+    "cost": 18.99,
+    "emp": "郑元坤C",
+    "sku": "15.001.003.014",
+    "code": "LS028100472612090030",
+    "member": "刘依蓉",
+    "phone": "183****1040"
+   },
+   {
     "date": "2026-12-08",
     "name": "Cooyee 华为mate X7 3D热弯全胶钢化膜",
     "qty": 1.0,
@@ -5360,9 +6022,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.005.011",
-    "code": "LS028100472612060013",
-    "member": "赵雨",
-    "phone": "198****6299"
+    "code": "LS028100472612060014",
+    "member": "程旭洲",
+    "phone": "180****2342"
    },
    {
     "date": "2026-12-06",
@@ -5377,9 +6039,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.005.011",
-    "code": "LS028100472612060013",
-    "member": "赵雨",
-    "phone": "198****6299"
+    "code": "LS028100472612060014",
+    "member": "程旭洲",
+    "phone": "180****2342"
    },
    {
     "date": "2026-12-06",
@@ -6346,9 +7008,9 @@
     "cost": 18.99,
     "emp": "乔玉宇",
     "sku": "15.001.003.014",
-    "code": "LS028100472612010009",
-    "member": "郭正存",
-    "phone": "189****3660"
+    "code": "LS028100472612010019",
+    "member": "余篇勇",
+    "phone": "139****5913"
    },
    {
     "date": "2026-12-01",
@@ -6431,9 +7093,9 @@
     "cost": 18.99,
     "emp": "乔玉宇",
     "sku": "15.001.003.014",
-    "code": "LS028100472612010009",
-    "member": "郭正存",
-    "phone": "189****3660"
+    "code": "LS028100472612010019",
+    "member": "余篇勇",
+    "phone": "139****5913"
    }
   ]
  },
@@ -6904,6 +7566,51 @@
    "cat": "增值"
   },
   {
+   "code": "XSCK26120900623",
+   "type": "贴膜",
+   "emp": "李俊琪",
+   "product": "Cooyee华为P70/P80/P90pro高清钢化膜",
+   "sku": "15.001.003.039",
+   "qty": 2.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -38.0,
+   "cost": 38.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900623",
+   "type": "贴膜",
+   "emp": "李俊琪",
+   "product": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+   "sku": "15.001.003.046",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -23.96,
+   "cost": 23.96,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900627",
+   "type": "贴膜",
+   "emp": "李俊琪",
+   "product": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+   "sku": "15.001.003.046",
+   "qty": 3.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -71.88,
+   "cost": 71.88,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
    "code": "XSCK26120900439",
    "type": "保护壳类",
    "emp": "田蕊",
@@ -6917,6 +7624,201 @@
    "cost": 222.9,
    "gpr": null,
    "cat": "其他"
+  },
+  {
+   "code": "XSCK26120900601",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "COOYEE 华为Mate70 pro-Mate70 pro+ 一体镜头膜 带定位器",
+   "sku": "09.999.009.081",
+   "qty": 3.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -71.17,
+   "cost": 71.17,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900607",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为 Mate Xt2高清钢化膜",
+   "sku": "15.001.003.072",
+   "qty": 2.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -38.0,
+   "cost": 38.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900607",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为mate90-90 pro一体镜头膜",
+   "sku": "15.001.003.086",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -22.0,
+   "cost": 22.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900614",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为Pura90Pro铝合金镜头膜 黑色 带定位器",
+   "sku": "15.001.003.041",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -26.0,
+   "cost": 26.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900614",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为PuraX View一体镜头膜",
+   "sku": "15.001.003.071",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -24.0,
+   "cost": 24.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900614",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为mate90-90 pro一体镜头膜",
+   "sku": "15.001.003.086",
+   "qty": 2.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -44.0,
+   "cost": 44.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900616",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为P90 proMax高清钢化膜",
+   "sku": "15.001.003.040",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -18.99,
+   "cost": 18.99,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900616",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为Pura X MAX前屏高清钢化膜",
+   "sku": "15.001.003.045",
+   "qty": 2.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -43.96,
+   "cost": 43.96,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900616",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为Nova16一体镜头膜",
+   "sku": "15.001.003.052",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -24.0,
+   "cost": 24.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900620",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为P70/P80/P90pro高清钢化膜",
+   "sku": "15.001.003.039",
+   "qty": 2.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -38.0,
+   "cost": 38.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900620",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为Pura X MAX前屏高清钢化膜",
+   "sku": "15.001.003.045",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -21.98,
+   "cost": 21.98,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900637",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为Nova14/15/16高清钢化膜",
+   "sku": "15.001.003.013",
+   "qty": 3.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -57.0,
+   "cost": 57.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900637",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为Pura Xmax一体镜头膜 带定位器",
+   "sku": "15.001.003.046",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -23.96,
+   "cost": 23.96,
+   "gpr": null,
+   "cat": "增值"
   },
   {
    "code": "XSCK26120900418",
@@ -6947,6 +7849,51 @@
    "cost": 2346.0,
    "gpr": 0.02209253855773239,
    "cat": "手机"
+  },
+  {
+   "code": "XSCK26120900649",
+   "type": "贴膜",
+   "emp": "郑元坤C",
+   "product": "MOCOLL 铂金1 系列 HUAWEI 2.5D高清全屏钢化玻璃膜-Mate80 Pro max/RS 黑色",
+   "sku": "15.001.003.062",
+   "qty": 3.0,
+   "origPrice": 300.0,
+   "discPrice": 0.0,
+   "amount": 300.0,
+   "profit": 252.0,
+   "cost": 48.0,
+   "gpr": 0.84,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900649",
+   "type": "贴膜",
+   "emp": "郑元坤C",
+   "product": "DEVIA智能机(105*180mm)Ultra基础款TPU高清防爆膜",
+   "sku": "15.001.003.069",
+   "qty": 1.0,
+   "origPrice": 40.0,
+   "discPrice": 0.0,
+   "amount": 40.0,
+   "profit": 37.8,
+   "cost": 2.2,
+   "gpr": 0.945,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26120900652",
+   "type": "贴膜",
+   "emp": "郑元坤C",
+   "product": "Cooyee华为Nova15 Pro/Ultra高清钢化膜",
+   "sku": "15.001.003.014",
+   "qty": 1.0,
+   "origPrice": 100.0,
+   "discPrice": 0.0,
+   "amount": 100.0,
+   "profit": 81.01,
+   "cost": 18.99,
+   "gpr": 0.8101,
+   "cat": "增值"
   }
  ],
  "qudao": {
@@ -7358,21 +8305,6 @@
       "cost": 5100.0
      },
      {
-      "date": "2026-12-05",
-      "code": "LS028100472612050009",
-      "product": "华为 Mate90 Air SUP-AL91  12GB+512GB  曜石黑",
-      "sku": "01.001.094.001.004",
-      "qty": 1.0,
-      "amount": 5799.0,
-      "member": "杨刘刚",
-      "phone": "152****9645",
-      "origPrice": 5999.0,
-      "discPrice": 200.0,
-      "profit": 674.0,
-      "gpr": 0.1162,
-      "cost": 5125.0
-     },
-     {
       "date": "2026-12-09",
       "code": "LS028100472612060001",
       "product": "华为 Mate90 Air SUP-AL91  12GB+512GB  曜石黑",
@@ -7386,6 +8318,21 @@
       "profit": -674.0,
       "gpr": 0.1162,
       "cost": -5125.0
+     },
+     {
+      "date": "2026-12-05",
+      "code": "LS028100472612050009",
+      "product": "华为 Mate90 Air SUP-AL91  12GB+512GB  曜石黑",
+      "sku": "01.001.094.001.004",
+      "qty": 1.0,
+      "amount": 5799.0,
+      "member": "杨刘刚",
+      "phone": "152****9645",
+      "origPrice": 5999.0,
+      "discPrice": 200.0,
+      "profit": 674.0,
+      "gpr": 0.1162,
+      "cost": 5125.0
      },
      {
       "date": "2026-12-04",
@@ -7509,26 +8456,6 @@
      },
      {
       "date": "2026-12-04",
-      "code": "LS028100472612040007",
-      "product": "华为-手提袋-中",
-      "sku": "17.002.001.002",
-      "qty": 2.0,
-      "amount": 0.0,
-      "member": "史涛",
-      "phone": "153****5535"
-     },
-     {
-      "date": "2026-12-06",
-      "code": "LS028100472612060002",
-      "product": "华为-手提袋-中",
-      "sku": "17.002.001.002",
-      "qty": 2.0,
-      "amount": 0.0,
-      "member": "杨刘刚",
-      "phone": "152****9645"
-     },
-     {
-      "date": "2026-12-04",
       "code": "LS028100472612040026",
       "product": "华为-手提袋-中",
       "sku": "17.002.001.002",
@@ -7550,22 +8477,32 @@
      {
       "date": "2026-12-09",
       "code": "LS028100472612060001",
-      "product": "华为-手提袋-中",
+      "product": "COOYEE 华为Mate70 pro-Mate70 pro+ 一体镜头膜 带定位器",
       "sku": "17.002.001.002",
       "qty": -1.0,
       "amount": 0.0,
       "member": "杨刘刚",
-      "phone": "152****9645"
+      "phone": "152****9645",
+      "origPrice": 0.0,
+      "discPrice": 0.0,
+      "profit": -71.17,
+      "gpr": null,
+      "cost": 71.17
      },
      {
       "date": "2026-12-09",
       "code": "LS028100472612090005",
-      "product": "华为-手提袋-中",
+      "product": "Cooyee华为mate90-90 pro一体镜头膜",
       "sku": "17.002.001.002",
       "qty": 1.0,
       "amount": 0.0,
       "member": "史涛",
-      "phone": "153****5535"
+      "phone": "153****5535",
+      "origPrice": 0.0,
+      "discPrice": 0.0,
+      "profit": -22.0,
+      "gpr": null,
+      "cost": 22.0
      },
      {
       "date": "2026-12-05",
@@ -7588,14 +8525,39 @@
       "phone": "173****0520"
      },
      {
-      "date": "2026-12-09",
-      "code": "LS028100472612090006",
+      "date": "2026-12-06",
+      "code": "LS028100472612060002",
       "product": "华为-手提袋-中",
       "sku": "17.002.001.002",
       "qty": 2.0,
       "amount": 0.0,
+      "member": "杨刘刚",
+      "phone": "152****9645"
+     },
+     {
+      "date": "2026-12-09",
+      "code": "LS028100472612090006",
+      "product": "Cooyee华为 Mate Xt2高清钢化膜",
+      "sku": "17.002.001.002",
+      "qty": 2.0,
+      "amount": 0.0,
       "member": "张恩",
-      "phone": "182****9735"
+      "phone": "182****9735",
+      "origPrice": 0.0,
+      "discPrice": 0.0,
+      "profit": -38.0,
+      "gpr": null,
+      "cost": 38.0
+     },
+     {
+      "date": "2026-12-04",
+      "code": "LS028100472612040007",
+      "product": "华为-手提袋-中",
+      "sku": "17.002.001.002",
+      "qty": 2.0,
+      "amount": 0.0,
+      "member": "史涛",
+      "phone": "153****5535"
      }
     ]
    },
