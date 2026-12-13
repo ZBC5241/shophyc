@@ -10,7 +10,7 @@
   "isToday": true,
   "lagDays": 0,
   "todayLabel": "12-13",
-  "fetchTime": "21:39",
+  "fetchTime": "22:09",
   "employees": [
    "张梅",
    "李俊琪",
@@ -21,7 +21,7 @@
   "sourceFile": "华阳城门店毛利明细表-华为终端.xlsx",
   "sourceRows": 458,
   "dayRows": 28,
-  "generatedAt": "2026-12-13 21:39:24"
+  "generatedAt": "2026-12-13 22:09:27"
  },
  "store": {
   "performance": {
