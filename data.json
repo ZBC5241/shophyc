@@ -10,7 +10,7 @@
   "isToday": true,
   "lagDays": 0,
   "todayLabel": "12-16",
-  "fetchTime": "14:14",
+  "fetchTime": "18:14",
   "employees": [
    "张梅",
    "李俊琪",
@@ -19,17 +19,17 @@
    "田蕊"
   ],
   "sourceFile": "华阳城门店毛利明细表-华为终端.xlsx",
-  "sourceRows": 491,
-  "dayRows": 1,
-  "generatedAt": "2026-12-16 14:14:40"
+  "sourceRows": 494,
+  "dayRows": 4,
+  "generatedAt": "2026-12-16 18:14:39"
  },
  "store": {
   "performance": {
    "毛利": {
     "task": 280000.0,
-    "done": 173965.49000000002,
-    "gap": -106034.50999999998,
-    "rate": 0.6213053214285715
+    "done": 173865.68000000002,
+    "gap": -106134.31999999998,
+    "rate": 0.6209488571428572
    },
    "手机": {
     "task": 220.0,
@@ -130,15 +130,15 @@
    },
    "增值": {
     "task": 83000.0,
-    "done": 44973.16,
-    "gap": -38026.84,
-    "rate": 0.5418453012048193
+    "done": 44873.35,
+    "gap": -38126.65,
+    "rate": 0.5406427710843373
    },
    "健康度": {
     "coupon": 40493.13,
-    "ratio": 0.2327653030494726,
-    "grossMargin": 0.12083035729553744,
-    "增值率": 0.031236787201354546
+    "ratio": 0.2328989251932871,
+    "grossMargin": 0.12076103275328674,
+    "增值率": 0.03116746265910385
    },
    "星联会员": {
     "优享": 26.0,
@@ -148,8 +148,8 @@
   },
   "dailyDone": {
    "手机": 0.0,
-   "毛利": 370.0,
-   "增值": 0.0,
+   "毛利": 270.19,
+   "增值": -99.81,
    "智慧办公": 0.0,
    "音频穿戴": 1.0,
    "HD": 0.0,
@@ -793,8 +793,8 @@
    "performance": {
     "毛利": {
      "task": 0.0,
-     "done": -3272.0600000000004,
-     "gap": -3272.0600000000004,
+     "done": -3371.8700000000003,
+     "gap": -3371.8700000000003,
      "rate": null
     },
     "手机": {
@@ -896,15 +896,15 @@
     },
     "增值": {
      "task": 0.0,
-     "done": -135.22000000000006,
-     "gap": -135.22000000000006,
+     "done": -235.03000000000006,
+     "gap": -235.03000000000006,
      "rate": null
     },
     "健康度": {
      "coupon": 7924.8,
-     "ratio": -2.421960477497356,
-     "grossMargin": -0.1877807046238429,
-     "增值率": -0.007760159312248566
+     "ratio": -2.3502685453472405,
+     "grossMargin": -0.19350871454068602,
+     "增值率": -0.013488169229091703
     },
     "星联会员": {
      "优享": 0.0,
@@ -914,8 +914,8 @@
    },
    "dailyDone": {
     "手机": 0.0,
-    "毛利": 0.0,
-    "增值": 0.0,
+    "毛利": -99.81,
+    "增值": -99.81,
     "智慧办公": 0.0,
     "音频穿戴": 0.0,
     "HD": 0.0,
@@ -1188,6 +1188,11 @@
      "name": "李俊琪",
      "orders": 1,
      "gross": 370.0
+    },
+    {
+     "name": "田蕊",
+     "orders": 3,
+     "gross": -99.81
     }
    ],
    "idle": [
@@ -1195,8 +1200,8 @@
     "郑元坤C",
     "乔玉宇"
    ],
-   "totalOrders": 1,
-   "totalGross": 370.0
+   "totalOrders": 4,
+   "totalGross": 270.19
   },
   "advices": [
    {
@@ -1253,6 +1258,60 @@
      "cost": 1223.0,
      "costRatio": 0.8219086021505376,
      "cat": "穿戴",
+     "isReturn": false,
+     "isBundle": false
+    },
+    {
+     "emp": "田蕊",
+     "product": "COOYEE 华为Mate pro-Mate60 pro+ 3D热弯全胶钢化膜",
+     "code": "XSCK26121600173",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -36.81,
+     "cost": 36.81,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为mate60pro/pro+一体镜头膜",
+     "code": "XSCK26121600173",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -42.0,
+     "cost": 42.0,
+     "costRatio": null,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "田蕊",
+     "product": "Cooyee华为mate60pro/pro+一体镜头膜",
+     "code": "XSCK26121600175",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": -21.0,
+     "cost": 21.0,
+     "costRatio": null,
+     "cat": "增值",
      "isReturn": false,
      "isBundle": false
     }
@@ -1715,9 +1774,9 @@
     "cost": 15470.0,
     "emp": "张梅",
     "sku": "01.001.095.002.008",
-    "code": "LS028100472612130010",
-    "member": "田先生",
-    "phone": "180****8843"
+    "code": "LS028100472612130012",
+    "member": "任园",
+    "phone": "181****5888"
    },
    {
     "date": "2026-12-13",
@@ -1749,9 +1808,9 @@
     "cost": 15470.0,
     "emp": "张梅",
     "sku": "01.001.095.002.008",
-    "code": "LS028100472612130010",
-    "member": "田先生",
-    "phone": "180****8843"
+    "code": "LS028100472612130012",
+    "member": "任园",
+    "phone": "181****5888"
    },
    {
     "date": "2026-12-13",
@@ -3313,9 +3372,9 @@
     "cost": 14560.0,
     "emp": "李俊琪",
     "sku": "01.001.095.002.004",
-    "code": "LS028100472612040031",
-    "member": "杨院峰",
-    "phone": "158****0188"
+    "code": "LS028100472612010001",
+    "member": "赵国绒",
+    "phone": "152****3023"
    },
    {
     "date": "2026-12-04",
@@ -3347,9 +3406,9 @@
     "cost": 14560.0,
     "emp": "李俊琪",
     "sku": "01.001.095.002.003",
-    "code": "LS028100472612040031",
-    "member": "杨院峰",
-    "phone": "158****0188"
+    "code": "LS028100472612010001",
+    "member": "赵国绒",
+    "phone": "152****3023"
    },
    {
     "date": "2026-12-04",
@@ -3517,9 +3576,9 @@
     "cost": 14560.0,
     "emp": "李俊琪",
     "sku": "01.001.095.002.003",
-    "code": "LS028100472612040031",
-    "member": "杨院峰",
-    "phone": "158****0188"
+    "code": "LS028100472612010001",
+    "member": "赵国绒",
+    "phone": "152****3023"
    },
    {
     "date": "2026-12-04",
@@ -6262,6 +6321,57 @@
    }
   ],
   "增值": [
+   {
+    "date": "2026-12-16",
+    "name": "COOYEE 华为Mate pro-Mate60 pro+ 3D热弯全胶钢化膜",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -36.81,
+    "gpr": null,
+    "so": "",
+    "cost": 36.81,
+    "emp": "田蕊",
+    "sku": "09.999.009.074",
+    "code": "LS028100472612160003",
+    "member": "陈学明",
+    "phone": "159****0705"
+   },
+   {
+    "date": "2026-12-16",
+    "name": "Cooyee华为mate60pro/pro+一体镜头膜",
+    "qty": 2.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -42.0,
+    "gpr": null,
+    "so": "",
+    "cost": 42.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.036",
+    "code": "LS028100472612160003",
+    "member": "陈学明",
+    "phone": "159****0705"
+   },
+   {
+    "date": "2026-12-16",
+    "name": "Cooyee华为mate60pro/pro+一体镜头膜",
+    "qty": 1.0,
+    "origPrice": 0.0,
+    "discPrice": 0.0,
+    "amount": 0.0,
+    "profit": -21.0,
+    "gpr": null,
+    "so": "",
+    "cost": 21.0,
+    "emp": "田蕊",
+    "sku": "15.001.003.036",
+    "code": "LS028100472612160003",
+    "member": "陈学明",
+    "phone": "159****0705"
+   },
    {
     "date": "2026-12-15",
     "name": "rock space Mate90 Pro Max/RS/80 Pro Max/80 RS/Pro Max 风驰版 2.5D全屏高清钢化膜(单片装)",
@@ -9188,6 +9298,51 @@
    "cost": 1223.0,
    "gpr": 0.24865591397849462,
    "cat": "穿戴"
+  },
+  {
+   "code": "XSCK26121600173",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "COOYEE 华为Mate pro-Mate60 pro+ 3D热弯全胶钢化膜",
+   "sku": "09.999.009.074",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -36.81,
+   "cost": 36.81,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26121600173",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为mate60pro/pro+一体镜头膜",
+   "sku": "15.001.003.036",
+   "qty": 2.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -42.0,
+   "cost": 42.0,
+   "gpr": null,
+   "cat": "增值"
+  },
+  {
+   "code": "XSCK26121600175",
+   "type": "贴膜",
+   "emp": "田蕊",
+   "product": "Cooyee华为mate60pro/pro+一体镜头膜",
+   "sku": "15.001.003.036",
+   "qty": 1.0,
+   "origPrice": 0.0,
+   "discPrice": 0.0,
+   "amount": 0.0,
+   "profit": -21.0,
+   "cost": 21.0,
+   "gpr": null,
+   "cat": "增值"
   }
  ],
  "qudao": {
