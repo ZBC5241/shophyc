@@ -1,16 +1,16 @@
 {
  "meta": {
   "storeName": "华为华阳城合作店",
-  "date": "2026-12-18",
-  "dayTitle": "12-18达成",
-  "timeProgress": 0.5806451612903226,
-  "remainDays": 11,
-  "naturalRemainDays": 14,
-  "refDate": "2026-12-18",
+  "date": "2026-12-19",
+  "dayTitle": "12-19达成",
+  "timeProgress": 0.6129032258064516,
+  "remainDays": 10,
+  "naturalRemainDays": 13,
+  "refDate": "2026-12-19",
   "isToday": true,
   "lagDays": 0,
-  "todayLabel": "12-18",
-  "fetchTime": "22:57",
+  "todayLabel": "12-19",
+  "fetchTime": "14:14",
   "employees": [
    "张梅",
    "李俊琪",
@@ -19,17 +19,17 @@
    "田蕊"
   ],
   "sourceFile": "华阳城门店毛利明细表-华为终端.xlsx",
-  "sourceRows": 562,
-  "dayRows": 28,
-  "generatedAt": "2026-12-18 22:57:31"
+  "sourceRows": 568,
+  "dayRows": 6,
+  "generatedAt": "2026-12-19 14:14:29"
  },
  "store": {
   "performance": {
    "毛利": {
     "task": 280000.0,
-    "done": 190147.91,
-    "gap": -89852.09,
-    "rate": 0.6790996785714286
+    "done": 190864.37,
+    "gap": -89135.63,
+    "rate": 0.6816584642857143
    },
    "手机": {
     "task": 220.0,
@@ -39,9 +39,9 @@
    },
    "PC": {
     "task": 12.0,
-    "done": 5.0,
-    "gap": -7.0,
-    "rate": 0.4166666666666667
+    "done": 6.0,
+    "gap": -6.0,
+    "rate": 0.5
    },
    "平板": {
     "task": 20.0,
@@ -69,9 +69,9 @@
    },
    "智慧办公": {
     "task": 32.0,
-    "done": 16.0,
-    "gap": -16.0,
-    "rate": 0.5
+    "done": 17.0,
+    "gap": -15.0,
+    "rate": 0.53125
    },
    "音频穿戴": {
     "task": 135.0,
@@ -81,11 +81,11 @@
    },
    "销额": {
     "task": 2100000.0,
-    "done": 1619289.6600000001,
-    "gap": -480710.33999999985,
-    "rate": 0.7710903142857144
+    "done": 1628686.6600000001,
+    "gap": -471313.33999999985,
+    "rate": 0.7755650761904762
    },
-   "绩效": 42.8513188
+   "绩效": 43.087503
   },
   "qcs": {
    "合约": {
@@ -96,9 +96,9 @@
    },
    "会员搭售率": {
     "terminal": 158.0,
-    "care": 33.0,
-    "gap": -15.0,
-    "rate": 0.2088607594936709,
+    "care": 32.0,
+    "gap": -16.0,
+    "rate": 0.20253164556962025,
     "target": 0.3
    },
    "回收搭售率": {
@@ -108,9 +108,9 @@
     "target": 0.25
    },
    "贴膜率": {
-    "orders": 184.0,
-    "gap": 105.0,
-    "rate": 0.8141592920353983,
+    "orders": 186.0,
+    "gap": 107.0,
+    "rate": 0.8193832599118943,
     "target": 0.5
    },
    "考核机型": {
@@ -130,43 +130,43 @@
    },
    "增值": {
     "task": 83000.0,
-    "done": 52832.47,
-    "gap": -30167.53,
-    "rate": 0.6365357831325301
+    "done": 53049.93,
+    "gap": -29950.07,
+    "rate": 0.6391557831325301
    },
    "健康度": {
-    "coupon": 45470.13,
-    "ratio": 0.23913031702530937,
-    "grossMargin": 0.11742674253845355,
-    "增值率": 0.03262694211238278
+    "coupon": 54331.130000000005,
+    "ratio": 0.28465831522143187,
+    "grossMargin": 0.11718912832502722,
+    "增值率": 0.03257221373692592
    },
    "星联会员": {
-    "优享": 30.0,
+    "优享": 29.0,
     "尊享": 5.0,
-    "合计": 35.0
+    "合计": 34.0
    }
   },
   "dailyDone": {
-   "手机": 10.0,
-   "毛利": 6453.599999999999,
-   "增值": 3308.61,
+   "手机": 0.0,
+   "毛利": 716.46,
+   "增值": 217.45999999999998,
    "智慧办公": 1.0,
-   "音频穿戴": 6.0,
+   "音频穿戴": 0.0,
    "HD": 0.0,
-   "会员": 3.0,
+   "会员": -1.0,
    "回收": 0.0,
-   "贴膜": 5.0,
-   "合约": 1,
-   "滞销": 2.0,
-   "星联会员": 3.0,
-   "销额": 81409.0
+   "贴膜": 3.0,
+   "合约": 0,
+   "滞销": 0.0,
+   "星联会员": -1.0,
+   "销额": 9397.0
   },
   "dailyGap": {
-   "手机": 8.0,
-   "毛利": 7862.0,
-   "增值": 2690.0,
+   "手机": 9.0,
+   "毛利": 8575.0,
+   "增值": 2936.0,
    "智慧办公": 4.0,
-   "音频穿戴": 8.0,
+   "音频穿戴": 9.0,
    "HD": 2.0,
    "会员": 3.0,
    "回收": 6.0,
@@ -289,8 +289,8 @@
      "rate": 0.8644854545454546
     },
     "健康度": {
-     "coupon": 12012.94,
-     "ratio": 0.16865985715296586,
+     "coupon": 12812.94,
+     "ratio": 0.17989173592055918,
      "grossMargin": 0.12425091840799649,
      "增值率": 0.03317740383135945
     },
@@ -301,24 +301,24 @@
     }
    },
    "dailyDone": {
-    "手机": 3.0,
-    "毛利": 3996.0,
-    "增值": 1051.0,
+    "手机": 0.0,
+    "毛利": 0.0,
+    "增值": 0.0,
     "智慧办公": 0.0,
-    "音频穿戴": 2.0,
+    "音频穿戴": 0.0,
     "HD": 0.0,
-    "会员": 2.0,
+    "会员": 0.0,
     "回收": 0.0,
-    "贴膜": 2.0,
+    "贴膜": 0.0,
     "合约": 0,
     "滞销": 0.0,
-    "星联会员": 2.0,
-    "销额": 31694.0
+    "星联会员": 0.0,
+    "销额": 0.0
    },
    "dailyGap": {
     "手机": 1.0,
     "毛利": 0,
-    "增值": 272.0,
+    "增值": 299.0,
     "智慧办公": 1.0,
     "音频穿戴": 1.0,
     "HD": 0,
@@ -388,9 +388,9 @@
     },
     "销额": {
      "task": 525000.0,
-     "done": 601711.86,
-     "gap": 76711.85999999999,
-     "rate": 1.1461178285714286
+     "done": 601311.86,
+     "gap": 76311.85999999999,
+     "rate": 1.145355923809524
     },
     "绩效": 93.820332
    },
@@ -403,9 +403,9 @@
     },
     "会员搭售率": {
      "terminal": 50.0,
-     "care": 11.0,
-     "gap": -4.0,
-     "rate": 0.22,
+     "care": 10.0,
+     "gap": -5.0,
+     "rate": 0.2,
      "target": 0.3
     },
     "回收搭售率": {
@@ -415,9 +415,9 @@
      "target": 0.25
     },
     "贴膜率": {
-     "orders": 35.0,
-     "gap": 1.0,
-     "rate": 0.5223880597014925,
+     "orders": 34.0,
+     "gap": 0.0,
+     "rate": 0.5074626865671642,
      "target": 0.5
     },
     "考核机型": {
@@ -442,36 +442,36 @@
      "rate": 0.9705954545454545
     },
     "健康度": {
-     "coupon": 10887.539999999999,
-     "ratio": 0.14640933681352591,
-     "grossMargin": 0.12358689423206651,
-     "增值率": 0.03548725132324963
+     "coupon": 16949.54,
+     "ratio": 0.22792760446293014,
+     "grossMargin": 0.12366910574489585,
+     "增值率": 0.035510857876643244
     },
     "星联会员": {
-     "优享": 11.0,
+     "优享": 10.0,
      "尊享": 0.0,
-     "合计": 11.0
+     "合计": 10.0
     }
    },
    "dailyDone": {
-    "手机": 1.0,
-    "毛利": 5050.0,
-    "增值": 2096.0,
+    "手机": 0.0,
+    "毛利": 0.0,
+    "增值": 0.0,
     "智慧办公": 0.0,
-    "音频穿戴": 4.0,
+    "音频穿戴": 0.0,
     "HD": 0.0,
-    "会员": 1.0,
+    "会员": -1.0,
     "回收": 0.0,
     "贴膜": 0.0,
-    "合约": 1,
+    "合约": 0,
     "滞销": 0.0,
-    "星联会员": 1.0,
-    "销额": 23985.0
+    "星联会员": -1.0,
+    "销额": -400.0
    },
    "dailyGap": {
     "手机": 1.0,
     "毛利": 0,
-    "增值": 59.0,
+    "增值": 65.0,
     "智慧办公": 1.0,
     "音频穿戴": 2.0,
     "HD": 1.0,
@@ -487,9 +487,9 @@
    "performance": {
     "毛利": {
      "task": 70000.0,
-     "done": 26978.579999999994,
-     "gap": -43021.420000000006,
-     "rate": 0.38540828571428565
+     "done": 27695.03999999999,
+     "gap": -42304.96000000001,
+     "rate": 0.3956434285714284
     },
     "手机": {
      "task": 55.0,
@@ -499,9 +499,9 @@
     },
     "PC": {
      "task": 3.0,
-     "done": 0.0,
-     "gap": -3.0,
-     "rate": 0.0
+     "done": 1.0,
+     "gap": -2.0,
+     "rate": 0.3333333333333333
     },
     "平板": {
      "task": 5.0,
@@ -529,9 +529,9 @@
     },
     "智慧办公": {
      "task": 8.0,
-     "done": 3.0,
-     "gap": -5.0,
-     "rate": 0.375
+     "done": 4.0,
+     "gap": -4.0,
+     "rate": 0.5
     },
     "音频穿戴": {
      "task": 34.0,
@@ -541,11 +541,11 @@
     },
     "销额": {
      "task": 525000.0,
-     "done": 210918.03,
-     "gap": -314081.97,
-     "rate": 0.40174862857142857
+     "done": 220715.03,
+     "gap": -304284.97,
+     "rate": 0.42040958095238096
     },
-    "绩效": 47.518387
+    "绩效": 48.699308
    },
    "qcs": {
     "合约": {
@@ -568,9 +568,9 @@
      "target": 0.25
     },
     "贴膜率": {
-     "orders": 56.0,
-     "gap": 36.0,
-     "rate": 1.4,
+     "orders": 59.0,
+     "gap": 38.0,
+     "rate": 1.4390243902439024,
      "target": 0.5
     },
     "考核机型": {
@@ -590,15 +590,15 @@
     },
     "增值": {
      "task": 22000.0,
-     "done": 7753.330000000001,
-     "gap": -14246.669999999998,
-     "rate": 0.35242409090909094
+     "done": 7970.790000000001,
+     "gap": -14029.21,
+     "rate": 0.3623086363636364
     },
     "健康度": {
-     "coupon": 9298.86,
-     "ratio": 0.3446756649163893,
-     "grossMargin": 0.12791025973455183,
-     "增值率": 0.03675992042975179
+     "coupon": 9898.86,
+     "ratio": 0.3574235675413361,
+     "grossMargin": 0.1254787224956995,
+     "增值率": 0.036113489869720246
     },
     "星联会员": {
      "优享": 4.0,
@@ -607,26 +607,26 @@
     }
    },
    "dailyDone": {
-    "手机": 2.0,
-    "毛利": 1383.01,
-    "增值": 81.01,
+    "手机": 0.0,
+    "毛利": 716.46,
+    "增值": 217.45999999999998,
     "智慧办公": 1.0,
     "音频穿戴": 0.0,
     "HD": 0.0,
     "会员": 0.0,
     "回收": 0.0,
-    "贴膜": 1.0,
+    "贴膜": 3.0,
     "合约": 0,
     "滞销": 0.0,
     "星联会员": 0.0,
-    "销额": 9597.0
+    "销额": 9797.0
    },
    "dailyGap": {
     "手机": 3.0,
-    "毛利": 3912.0,
-    "增值": 1296.0,
+    "毛利": 4231.0,
+    "增值": 1403.0,
     "智慧办公": 1.0,
-    "音频穿戴": 2.0,
+    "音频穿戴": 3.0,
     "HD": 1.0,
     "会员": 1.0,
     "回收": 1.0,
@@ -748,8 +748,8 @@
      "rate": 0.3127564705882353
     },
     "健康度": {
-     "coupon": 3706.99,
-     "ratio": 0.13956861998001532,
+     "coupon": 4306.99,
+     "ratio": 0.16215869224565652,
      "grossMargin": 0.12840702727468611,
      "增值率": 0.025704572570821295
     },
@@ -760,24 +760,24 @@
     }
    },
    "dailyDone": {
-    "手机": 2.0,
-    "毛利": 1095.6,
-    "增值": 80.6,
+    "手机": 0.0,
+    "毛利": 0.0,
+    "增值": 0.0,
     "智慧办公": 0.0,
     "音频穿戴": 0.0,
     "HD": 0.0,
     "会员": 0.0,
     "回收": 0.0,
-    "贴膜": 2.0,
+    "贴膜": 0.0,
     "合约": 0,
     "滞销": 0.0,
     "星联会员": 0.0,
-    "销额": 10583.0
+    "销额": 0.0
    },
    "dailyGap": {
-    "手机": 3.0,
-    "毛利": 3950.0,
-    "增值": 1063.0,
+    "手机": 4.0,
+    "毛利": 4344.0,
+    "增值": 1169.0,
     "智慧办公": 1.0,
     "音频穿戴": 3.0,
     "HD": 0,
@@ -901,8 +901,8 @@
      "rate": null
     },
     "健康度": {
-     "coupon": 9563.8,
-     "ratio": -1.0649459108851909,
+     "coupon": 10362.8,
+     "ratio": -1.1539159628307842,
      "grossMargin": -0.3379589732396539,
      "增值率": -0.022936901881239913
     },
@@ -913,8 +913,8 @@
     }
    },
    "dailyDone": {
-    "手机": 2.0,
-    "毛利": -5071.01,
+    "手机": 0.0,
+    "毛利": 0.0,
     "增值": 0.0,
     "智慧办公": 0.0,
     "音频穿戴": 0.0,
@@ -923,9 +923,9 @@
     "回收": 0.0,
     "贴膜": 0.0,
     "合约": 0,
-    "滞销": 2.0,
+    "滞销": 0.0,
     "星联会员": 0.0,
-    "销额": 5550.0
+    "销额": 0.0
    },
    "dailyGap": {}
   }
@@ -939,10 +939,10 @@
     "task": 35.0,
     "done": 11.0,
     "rate": 0.3142857142857143,
-    "lag": -0.26635944700460834,
+    "lag": -0.29861751152073734,
     "level": "warn",
     "lastDate": "2026-12-18",
-    "coldDays": 0,
+    "coldDays": 1,
     "needPerDay": 3.0,
     "sellers": {
      "张梅": 2.0,
@@ -957,21 +957,20 @@
     "name": "电脑",
     "unit": "台",
     "task": 12.0,
-    "done": 5.0,
-    "rate": 0.4166666666666667,
-    "lag": -0.16397849462365593,
+    "done": 6.0,
+    "rate": 0.5,
+    "lag": -0.11290322580645162,
     "level": "warn",
-    "lastDate": "2026-12-12",
-    "coldDays": 6,
+    "lastDate": "2026-12-19",
+    "coldDays": 0,
     "needPerDay": 1.0,
     "sellers": {
      "张梅": 2.0,
      "李俊琪": 2.0,
+     "郑元坤C": 1.0,
      "乔玉宇": 1.0
     },
-    "zeroPeople": [
-     "郑元坤C"
-    ]
+    "zeroPeople": []
    },
    {
     "key": "HD",
@@ -980,10 +979,10 @@
     "task": 2.0,
     "done": 1.0,
     "rate": 0.5,
-    "lag": -0.08064516129032262,
-    "level": "mid",
+    "lag": -0.11290322580645162,
+    "level": "warn",
     "lastDate": "2026-12-03",
-    "coldDays": 15,
+    "coldDays": 16,
     "needPerDay": 1.0,
     "sellers": {},
     "zeroPeople": [
@@ -998,10 +997,10 @@
     "task": 100.0,
     "done": 52.0,
     "rate": 0.52,
-    "lag": -0.0606451612903226,
-    "level": "mid",
+    "lag": -0.0929032258064516,
+    "level": "warn",
     "lastDate": "2026-12-18",
-    "coldDays": 0,
+    "coldDays": 1,
     "needPerDay": 5.0,
     "sellers": {
      "张梅": 22.0,
@@ -1018,10 +1017,10 @@
     "task": 20.0,
     "done": 11.0,
     "rate": 0.55,
-    "lag": -0.030645161290322576,
+    "lag": -0.06290322580645158,
     "level": "mid",
     "lastDate": "2026-12-18",
-    "coldDays": 0,
+    "coldDays": 1,
     "needPerDay": 1.0,
     "sellers": {
      "张梅": 3.0,
@@ -1038,11 +1037,11 @@
     "task": 220.0,
     "done": 158.0,
     "rate": 0.7181818181818181,
-    "lag": 0.13753665689149552,
+    "lag": 0.10527859237536652,
     "level": "good",
     "lastDate": "2026-12-18",
-    "coldDays": 0,
-    "needPerDay": 6.0,
+    "coldDays": 1,
+    "needPerDay": 7.0,
     "sellers": {
      "张梅": 50.0,
      "李俊琪": 50.0,
@@ -1071,19 +1070,18 @@
      "task": 22000.0,
      "rate": 0.9705954545454545
     },
-    "毛利率": 0.12358689423206651,
-    "券占比": 0.14640933681352591,
+    "毛利率": 0.12366910574489585,
+    "券占比": 0.22792760446293014,
     "strong": [
      "手机",
      "电脑",
-     "平板",
      "音频"
     ],
     "weak": [
      "HD 智慧屏"
     ],
-    "todayGross": 5050.0,
-    "todayPhone": 1.0,
+    "todayGross": 0.0,
+    "todayPhone": 0.0,
     "rank": 1,
     "level": "good"
    },
@@ -1106,28 +1104,27 @@
      "rate": 0.8644854545454546
     },
     "毛利率": 0.12425091840799649,
-    "券占比": 0.16865985715296586,
+    "券占比": 0.17989173592055918,
     "strong": [
      "手机",
      "电脑",
-     "平板",
      "穿戴"
     ],
     "weak": [
      "音频"
     ],
-    "todayGross": 3996.0,
-    "todayPhone": 3.0,
+    "todayGross": 0.0,
+    "todayPhone": 0.0,
     "rank": 2,
     "level": "good"
    },
    {
     "name": "郑元坤C",
-    "score": 0.4050071428571428,
+    "score": 0.41210162337662326,
     "毛利": {
-     "done": 26978.579999999994,
+     "done": 27695.03999999999,
      "task": 70000.0,
-     "rate": 0.38540828571428565
+     "rate": 0.3956434285714284
     },
     "手机": {
      "done": 26.0,
@@ -1135,22 +1132,19 @@
      "rate": 0.4727272727272727
     },
     "增值": {
-     "done": 7753.330000000001,
+     "done": 7970.790000000001,
      "task": 22000.0,
-     "rate": 0.35242409090909094
+     "rate": 0.3623086363636364
     },
-    "毛利率": 0.12791025973455183,
-    "券占比": 0.3446756649163893,
-    "strong": [
-     "平板"
-    ],
+    "毛利率": 0.1254787224956995,
+    "券占比": 0.3574235675413361,
+    "strong": [],
     "weak": [
-     "电脑",
      "音频",
      "HD 智慧屏"
     ],
-    "todayGross": 1383.01,
-    "todayPhone": 2.0,
+    "todayGross": 716.46,
+    "todayPhone": 0.0,
     "rank": 3,
     "level": "warn"
    },
@@ -1173,14 +1167,14 @@
      "rate": 0.3127564705882353
     },
     "毛利率": 0.12840702727468611,
-    "券占比": 0.13956861998001532,
+    "券占比": 0.16215869224565652,
     "strong": [],
     "weak": [
      "穿戴",
      "音频"
     ],
-    "todayGross": 1095.6,
-    "todayPhone": 2.0,
+    "todayGross": 0.0,
+    "todayPhone": 0.0,
     "rank": 4,
     "level": "warn"
    }
@@ -1188,47 +1182,41 @@
   "today": {
    "sold": [
     {
-     "name": "李俊琪",
-     "orders": 9,
-     "gross": 5050.0
-    },
-    {
-     "name": "张梅",
-     "orders": 8,
-     "gross": 3996.0
-    },
-    {
      "name": "郑元坤C",
-     "orders": 4,
-     "gross": 1383.01
-    },
-    {
-     "name": "乔玉宇",
      "orders": 5,
-     "gross": 1095.6
+     "gross": 716.46
     },
     {
-     "name": "田蕊",
-     "orders": 2,
-     "gross": -5071.01
+     "name": "李俊琪",
+     "orders": 1,
+     "gross": 0.0
     }
    ],
-   "idle": [],
-   "totalOrders": 28,
-   "totalGross": 6453.599999999999
+   "idle": [
+    "张梅",
+    "乔玉宇"
+   ],
+   "totalOrders": 6,
+   "totalGross": 716.46
   },
   "advices": [
    {
     "level": "warn",
     "icon": "🧊",
     "title": "断销品类",
-    "body": "电脑（6天，最后 12-12）、HD 智慧屏（15天，最后 12-03） 已经连续多天零动销。先查三件事：样机是否在位、有没有货、店员会不会讲卖点。"
+    "body": "HD 智慧屏（16天，最后 12-03） 已经连续多天零动销。先查三件事：样机是否在位、有没有货、店员会不会讲卖点。"
    },
    {
     "level": "warn",
     "icon": "📉",
-    "title": "进度落后（时间已过 58%）",
+    "title": "进度落后（时间已过 61%）",
     "body": "音频 还差 24件，日均要 3件。建议把这几项拆到人头，早会点名报进度。"
+   },
+   {
+    "level": "warn",
+    "icon": "⏰",
+    "title": "今日还没开单",
+    "body": "张梅、乔玉宇 今天暂无上账记录。先确认是没卖还是没及时上账，卖了要立刻补账。"
    },
    {
     "level": "good",
@@ -1252,495 +1240,45 @@
   "dealAnalysis": {
    "deals": [
     {
-     "emp": "乔玉宇",
-     "product": "华为 Mate90 Pro CMS-AL20  12GB+512GB  曜石黑",
-     "code": "XSCK26121800706",
+     "emp": "李俊琪",
+     "product": "星联优享（电信）-399",
+     "code": "XSCK26121900060",
      "channel": "自然客流",
      "bizType": "",
      "member": "",
-     "origPrice": 7499.0,
+     "origPrice": -400.0,
      "discount": 0,
      "discountRate": 0,
-     "amount": 7499.0,
-     "profit": 619.0,
-     "cost": 6880.0,
-     "costRatio": 0.9174556607547673,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "乔玉宇",
-     "product": "麦芒50 YEW-AL90  8GB+512GB  寰宇红",
-     "code": "XSCK26121800713",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 2999.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 2999.0,
-     "profit": 396.0,
-     "cost": 2603.0,
-     "costRatio": 0.8679559853284429,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "乔玉宇",
-     "product": "DEVIA智能机(105*180mm)Ultra基础款TPU高清防爆膜",
-     "code": "XSCK26121800523",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 85.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 85.0,
-     "profit": 80.6,
-     "cost": 4.4,
-     "costRatio": 0.05176470588235295,
+     "amount": -400.0,
+     "profit": 0.0,
+     "cost": 0.0,
+     "costRatio": null,
      "cat": "增值",
-     "isReturn": false,
+     "isReturn": true,
      "isBundle": false
     },
     {
-     "emp": "乔玉宇",
-     "product": "华为-手提袋-中",
-     "code": "XSCK26121800706",
+     "emp": "郑元坤C",
+     "product": "华为 MateBook Pro HAD-W32  32GB+1TB  柔光版触屏拂晓粉(14.2英寸鸿蒙系统)",
+     "code": "XSCK26121900113",
      "channel": "自然客流",
      "bizType": "",
      "member": "",
-     "origPrice": 0.0,
+     "origPrice": 9499.0,
      "discount": 0,
      "discountRate": 0,
-     "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
-     "costRatio": null,
-     "cat": "其他",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "乔玉宇",
-     "product": "华为-手提袋-中",
-     "code": "XSCK26121800713",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 0.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
-     "costRatio": null,
-     "cat": "其他",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "张梅",
-     "product": "华为 MateX8 典藏版 SKY-AL00  16GB+512GB  丹霞锦",
-     "code": "XSCK26121800608",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 15999.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 15999.0,
-     "profit": 1439.0,
-     "cost": 14560.0,
-     "costRatio": 0.9100568785549097,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "张梅",
-     "product": "华为 Pura90 KEE-AL00  12GB+512GB  丝绒黑",
-     "code": "XSCK26121800599",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 4899.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 4899.0,
-     "profit": 479.0,
-     "cost": 4420.0,
-     "costRatio": 0.9022249438660951,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "张梅",
-     "product": "华为 Pura90 KEE-AL00  12GB+512GB  丝绒黑",
-     "code": "XSCK26121800602",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 4899.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 4899.0,
-     "profit": 479.0,
-     "cost": 4420.0,
-     "costRatio": 0.9022249438660951,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "张梅",
-     "product": "华为 WATCH Air KTA-B19 (白色易扣氟橡胶表带)浮光白",
-     "code": "XSCK26121800658",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 2399.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 2399.0,
-     "profit": 274.0,
-     "cost": 2125.0,
-     "costRatio": 0.885785744060025,
-     "cat": "穿戴",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "张梅",
-     "product": "华为 WATCH Air KTA-B19 (黑色易扣氟橡胶表带)幻夜黑",
-     "code": "XSCK26121800660",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 2399.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 2399.0,
-     "profit": 274.0,
-     "cost": 2125.0,
-     "costRatio": 0.885785744060025,
-     "cat": "穿戴",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "张梅",
-     "product": "星联优享-499",
-     "code": "XSCK26121800608",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 499.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 499.0,
+     "amount": 9499.0,
      "profit": 499.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
-     "cat": "增值",
+     "cost": 9000.0,
+     "costRatio": 0.9474681545425835,
+     "cat": "PC",
      "isReturn": false,
      "isBundle": true
-    },
-    {
-     "emp": "张梅",
-     "product": "星联尊享-1000",
-     "code": "XSCK26121800687",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 400.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 400.0,
-     "profit": 400.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
-     "cat": "增值",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "张梅",
-     "product": "Cooyee华为Nova15 Pro一体镜头膜带定位器",
-     "code": "XSCK26121800687",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 200.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 200.0,
-     "profit": 152.0,
-     "cost": 48.0,
-     "costRatio": 0.24,
-     "cat": "增值",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "李俊琪",
-     "product": "华为 多协议超级快充移动电源10000mAh(Max 22.5W SE)P0008 Max 22.5W SE黑色",
-     "code": "XSCK26121800223",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 6250.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 6250.0,
-     "profit": 600.0,
-     "cost": 5650.0,
-     "costRatio": 0.904,
-     "cat": "其他",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "李俊琪",
-     "product": "华为 多协议超级快充移动电源10000mAh(Max 22.5W SE)P0008 Max 22.5W SE白色",
-     "code": "XSCK26121800223",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 6250.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 6250.0,
-     "profit": 600.0,
-     "cost": 5650.0,
-     "costRatio": 0.904,
-     "cat": "其他",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "李俊琪",
-     "product": "华为 PuraX View VOL-AL00  12GB+256GB  零度白",
-     "code": "XSCK26121800754",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 5899.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 5899.0,
-     "profit": 799.0,
-     "cost": 5100.0,
-     "costRatio": 0.8645533141210374,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "李俊琪",
-     "product": "华为 Watch GT7 Pro TUM-B49 46mm(黑色易扣氟橡胶表带) 碳晶黑",
-     "code": "XSCK26121801028",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 2688.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 2688.0,
-     "profit": 537.0,
-     "cost": 2151.0,
-     "costRatio": 0.8002232142857143,
-     "cat": "穿戴",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "李俊琪",
-     "product": "华为 WATCH FIT 5 Pro NKI-B29  丹霞橙 钛色铝合金表壳 橙色渐变尼龙表带",
-     "code": "XSCK26121801016",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 1999.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 1999.0,
-     "profit": 420.0,
-     "cost": 1737.0,
-     "costRatio": 0.8689344672336168,
-     "cat": "穿戴",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "李俊琪",
-     "product": "星联优享-499",
-     "code": "XSCK26121800412",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 500.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 500.0,
-     "profit": 500.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
-     "cat": "增值",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "李俊琪",
-     "product": "单卡新入网-购机赠费",
-     "code": "XSCK26121801038",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 399.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 399.0,
-     "profit": 1596.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
-     "cat": "增值",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "李俊琪",
-     "product": "华为 FreeBuds SE2 T0016有线充 耳机  海岛蓝",
-     "code": "XSCK26121800223",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 0.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 0.0,
-     "profit": -2.0,
-     "cost": 2.0,
-     "costRatio": null,
-     "cat": "音频",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "李俊琪",
-     "product": "5G半成卡",
-     "code": "XSCK26121801038",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 0.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
-     "costRatio": null,
-     "cat": "增值",
-     "isReturn": false,
-     "isBundle": true
-    },
-    {
-     "emp": "田蕊",
-     "product": "华为 Pocket2 艺术定制版 LEM-AL00 16GB+1TB 蓝梦",
-     "code": "XSCK26121800583",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 4250.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 4250.0,
-     "profit": -4550.0,
-     "cost": 8800.0,
-     "costRatio": 2.070588235294118,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "田蕊",
-     "product": "华为 nova14活力版 TYR-AL00  256GB  凝霜白",
-     "code": "XSCK26121800245",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 1300.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 1300.0,
-     "profit": -521.01,
-     "cost": 1821.01,
-     "costRatio": 1.4007769230769231,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "郑元坤C",
-     "product": "华为 MatePad Air Z AST-W00 12GB+256GB  珊瑚橙",
-     "code": "XSCK26121801071",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 3899.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 3899.0,
-     "profit": 490.0,
-     "cost": 3784.0,
-     "costRatio": 0.9705052577583996,
-     "cat": "平板",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "郑元坤C",
-     "product": "麦芒50 YEW-AL90  8GB+512GB  曜金黑",
-     "code": "XSCK26121800626",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 3099.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 3099.0,
-     "profit": 496.0,
-     "cost": 2603.0,
-     "costRatio": 0.839948370442078,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": false
-    },
-    {
-     "emp": "郑元坤C",
-     "product": "麦芒50 YEW-AL90  8GB+256GB  曜金黑",
-     "code": "XSCK26121800656",
-     "channel": "自然客流",
-     "bizType": "",
-     "member": "",
-     "origPrice": 2499.0,
-     "discount": 0,
-     "discountRate": 0,
-     "amount": 2499.0,
-     "profit": 316.0,
-     "cost": 2183.0,
-     "costRatio": 0.8735494197679071,
-     "cat": "手机",
-     "isReturn": false,
-     "isBundle": false
     },
     {
      "emp": "郑元坤C",
      "product": "Cooyee华为Nova15 Pro/Ultra高清钢化膜",
-     "code": "XSCK26121800719",
+     "code": "XSCK26121900146",
      "channel": "自然客流",
      "bizType": "",
      "member": "",
@@ -1754,20 +1292,74 @@
      "cat": "增值",
      "isReturn": false,
      "isBundle": false
+    },
+    {
+     "emp": "郑元坤C",
+     "product": "COOYEE 华为Mate X6 一体镜头膜",
+     "code": "XSCK26121900115",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 99.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 99.0,
+     "profit": 75.19,
+     "cost": 23.81,
+     "costRatio": 0.2405050505050505,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "郑元坤C",
+     "product": "COOYEE 华为Mate X6 热弯全胶钢化膜",
+     "code": "XSCK26121900115",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 99.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 99.0,
+     "profit": 61.26,
+     "cost": 37.74,
+     "costRatio": 0.3812121212121212,
+     "cat": "增值",
+     "isReturn": false,
+     "isBundle": true
+    },
+    {
+     "emp": "郑元坤C",
+     "product": "华为-手提袋-中",
+     "code": "XSCK26121900113",
+     "channel": "自然客流",
+     "bizType": "",
+     "member": "",
+     "origPrice": 0.0,
+     "discount": 0,
+     "discountRate": 0,
+     "amount": 0.0,
+     "profit": 0.0,
+     "cost": 0.0,
+     "costRatio": null,
+     "cat": "其他",
+     "isReturn": false,
+     "isBundle": true
     }
    ],
-   "totalAmount": 81409.0,
+   "totalAmount": 9397.0,
    "patterns": [
     {
      "name": "李俊琪",
      "badge": "达标",
      "badgeColor": "var(--red)",
-     "orders": 98,
-     "avgPrice": 6139.91693877551,
-     "bundleRate": 0.30612244897959184,
-     "avgDiscount": 0.050465747425459895,
-     "todayOrders": 9,
-     "action": "平均折扣 5%，注意控制让利节奏"
+     "orders": 99,
+     "avgPrice": 6077.897575757575,
+     "bundleRate": 0.30303030303030304,
+     "avgDiscount": 0.06539095755177143,
+     "todayOrders": 1,
+     "action": "平均折扣 7%，注意控制让利节奏"
     },
     {
      "name": "张梅",
@@ -1776,19 +1368,19 @@
      "orders": 95,
      "avgPrice": 6181.483789473684,
      "bundleRate": 0.37894736842105264,
-     "avgDiscount": 0.0649296166328347,
-     "todayOrders": 8,
-     "action": "平均折扣 6%，注意控制让利节奏"
+     "avgDiscount": 0.06353223305186763,
+     "todayOrders": 0,
+     "action": "今日暂无开单，先检查样机在位和话术准备；平均折扣 6%，注意控制让利节奏"
     },
     {
      "name": "郑元坤C",
      "badge": "需追赶",
      "badgeColor": "var(--amber)",
-     "orders": 68,
-     "avgPrice": 3101.7357352941176,
-     "bundleRate": 0.4411764705882353,
-     "avgDiscount": 0.07694016571909469,
-     "todayOrders": 4,
+     "orders": 71,
+     "avgPrice": 3108.662394366197,
+     "bundleRate": 0.4507042253521127,
+     "avgDiscount": 0.07688397867290594,
+     "todayOrders": 5,
      "action": "平均折扣 8%，注意控制让利节奏"
     },
     {
@@ -1798,12 +1390,25 @@
      "orders": 64,
      "avgPrice": 3791.27984375,
      "bundleRate": 0.765625,
-     "avgDiscount": 0.062267228324236416,
-     "todayOrders": 5,
-     "action": "平均折扣 6%，注意控制让利节奏"
+     "avgDiscount": 0.060779319850706705,
+     "todayOrders": 0,
+     "action": "今日暂无开单，先检查样机在位和话术准备；平均折扣 6%，注意控制让利节奏"
     }
    ],
-   "issues": []
+   "issues": [
+    {
+     "level": "danger",
+     "icon": "⚠️",
+     "title": "今日有退货",
+     "body": "星联优享（电信）-399，退货影响毛利。了解退货原因（质量/价格/冲动消费），做好售后挽留。"
+    },
+    {
+     "level": "warn",
+     "icon": "⏰",
+     "title": "多人未开单",
+     "body": "李俊琪、张梅、乔玉宇 今日暂无正向成交。没顾客时主动回访老客户，至少打 5 通电话。"
+    }
+   ]
   },
   "weekPlan": {
    "weekLabel": "12月14-18日",
@@ -1934,8 +1539,8 @@
    },
    "rules": "每日反馈·月度闭环 · 每晚11点前反馈 · 超时/漏反馈每项考核10 · 闭环时间20号"
   },
-  "timeProgress": 0.5806451612903226,
-  "remainDays": 11
+  "timeProgress": 0.6129032258064516,
+  "remainDays": 10
  },
  "details": {
   "手机": [
@@ -1943,8 +1548,8 @@
     "date": "2026-12-18",
     "name": "华为 nova14活力版 TYR-AL00  256GB  凝霜白",
     "qty": 1.0,
-    "origPrice": 1300.0,
-    "discPrice": 0.0,
+    "origPrice": 2099.0,
+    "discPrice": 799.0,
     "amount": 1300.0,
     "profit": -521.01,
     "gpr": -0.4008,
@@ -1974,8 +1579,8 @@
     "date": "2026-12-18",
     "name": "华为 Pura90 KEE-AL00  12GB+512GB  丝绒黑",
     "qty": 1.0,
-    "origPrice": 4899.0,
-    "discPrice": 0.0,
+    "origPrice": 5199.0,
+    "discPrice": 300.0,
     "amount": 4899.0,
     "profit": 479.0,
     "gpr": 0.0978,
@@ -1983,16 +1588,16 @@
     "cost": 4420.0,
     "emp": "张梅",
     "sku": "01.001.075.001.002",
-    "code": "LS028100472612180006",
-    "member": "马春昱",
-    "phone": "139****9716"
+    "code": "LS028100472612180007",
+    "member": "王宏",
+    "phone": "180****5665"
    },
    {
     "date": "2026-12-18",
     "name": "华为 Pura90 KEE-AL00  12GB+512GB  丝绒黑",
     "qty": 1.0,
-    "origPrice": 4899.0,
-    "discPrice": 0.0,
+    "origPrice": 5199.0,
+    "discPrice": 300.0,
     "amount": 4899.0,
     "profit": 479.0,
     "gpr": 0.0978,
@@ -2000,9 +1605,9 @@
     "cost": 4420.0,
     "emp": "张梅",
     "sku": "01.001.075.001.002",
-    "code": "LS028100472612180006",
-    "member": "马春昱",
-    "phone": "139****9716"
+    "code": "LS028100472612180007",
+    "member": "王宏",
+    "phone": "180****5665"
    },
    {
     "date": "2026-12-18",
@@ -2042,8 +1647,8 @@
     "date": "2026-12-18",
     "name": "麦芒50 YEW-AL90  8GB+256GB  曜金黑",
     "qty": 1.0,
-    "origPrice": 2499.0,
-    "discPrice": 0.0,
+    "origPrice": 2599.0,
+    "discPrice": 100.0,
     "amount": 2499.0,
     "profit": 316.0,
     "gpr": 0.1265,
@@ -2059,8 +1664,8 @@
     "date": "2026-12-18",
     "name": "华为 Mate90 Pro CMS-AL20  12GB+512GB  曜石黑",
     "qty": 1.0,
-    "origPrice": 7499.0,
-    "discPrice": 0.0,
+    "origPrice": 7999.0,
+    "discPrice": 500.0,
     "amount": 7499.0,
     "profit": 619.0,
     "gpr": 0.0825,
@@ -2076,8 +1681,8 @@
     "date": "2026-12-18",
     "name": "麦芒50 YEW-AL90  8GB+512GB  寰宇红",
     "qty": 1.0,
-    "origPrice": 2999.0,
-    "discPrice": 0.0,
+    "origPrice": 3099.0,
+    "discPrice": 100.0,
     "amount": 2999.0,
     "profit": 396.0,
     "gpr": 0.132,
@@ -2093,8 +1698,8 @@
     "date": "2026-12-18",
     "name": "华为 PuraX View VOL-AL00  12GB+256GB  零度白",
     "qty": 1.0,
-    "origPrice": 5899.0,
-    "discPrice": 0.0,
+    "origPrice": 5999.0,
+    "discPrice": 100.0,
     "amount": 5899.0,
     "profit": 799.0,
     "gpr": 0.1354,
@@ -2544,9 +2149,9 @@
     "cost": 15470.0,
     "emp": "张梅",
     "sku": "01.001.095.002.008",
-    "code": "LS028100472612130010",
-    "member": "田先生",
-    "phone": "180****8843"
+    "code": "LS028100472612130012",
+    "member": "任园",
+    "phone": "181****5888"
    },
    {
     "date": "2026-12-13",
@@ -2578,9 +2183,9 @@
     "cost": 15470.0,
     "emp": "张梅",
     "sku": "01.001.095.002.008",
-    "code": "LS028100472612130010",
-    "member": "田先生",
-    "phone": "180****8843"
+    "code": "LS028100472612130012",
+    "member": "任园",
+    "phone": "181****5888"
    },
    {
     "date": "2026-12-13",
@@ -4091,9 +3696,9 @@
     "cost": 15470.0,
     "emp": "李俊琪",
     "sku": "01.001.095.002.007",
-    "code": "LS028100472611280002",
-    "member": "杨子酉",
-    "phone": "137****1069"
+    "code": "LS028100472612040012",
+    "member": "王女士",
+    "phone": "138****8737"
    },
    {
     "date": "2026-12-04",
@@ -4295,9 +3900,9 @@
     "cost": 15470.0,
     "emp": "李俊琪",
     "sku": "01.001.095.002.007",
-    "code": "LS028100472611280002",
-    "member": "杨子酉",
-    "phone": "137****1069"
+    "code": "LS028100472612040012",
+    "member": "王女士",
+    "phone": "138****8737"
    },
    {
     "date": "2026-12-04",
@@ -4761,6 +4366,23 @@
   ],
   "PC": [
    {
+    "date": "2026-12-19",
+    "name": "华为 MateBook Pro HAD-W32  32GB+1TB  柔光版触屏拂晓粉(14.2英寸鸿蒙系统)",
+    "qty": 1.0,
+    "origPrice": 9499.0,
+    "discPrice": 0.0,
+    "amount": 9499.0,
+    "profit": 499.0,
+    "gpr": 0.0525,
+    "so": "",
+    "cost": 9000.0,
+    "emp": "郑元坤C",
+    "sku": "05.001.016.007.006",
+    "code": "LS028100472612190001",
+    "member": "李燕",
+    "phone": "153****3997"
+   },
+   {
     "date": "2026-12-12",
     "name": "华为 MatePad Edge QXS-W00 二合一平板电脑  16GB+512GB  皓月银",
     "qty": 1.0,
@@ -4851,8 +4473,8 @@
     "date": "2026-12-18",
     "name": "华为 MatePad Air Z AST-W00 12GB+256GB  珊瑚橙",
     "qty": 1.0,
-    "origPrice": 3899.0,
-    "discPrice": 0.0,
+    "origPrice": 4399.0,
+    "discPrice": 500.0,
     "amount": 3899.0,
     "profit": 490.0,
     "gpr": 0.1257,
@@ -5040,8 +4662,8 @@
     "date": "2026-12-18",
     "name": "华为 WATCH Air KTA-B19 (白色易扣氟橡胶表带)浮光白",
     "qty": 1.0,
-    "origPrice": 2399.0,
-    "discPrice": 0.0,
+    "origPrice": 2499.0,
+    "discPrice": 100.0,
     "amount": 2399.0,
     "profit": 274.0,
     "gpr": 0.1142,
@@ -5057,8 +4679,8 @@
     "date": "2026-12-18",
     "name": "华为 WATCH Air KTA-B19 (黑色易扣氟橡胶表带)幻夜黑",
     "qty": 1.0,
-    "origPrice": 2399.0,
-    "discPrice": 0.0,
+    "origPrice": 2499.0,
+    "discPrice": 100.0,
     "amount": 2399.0,
     "profit": 274.0,
     "gpr": 0.1142,
@@ -5074,8 +4696,8 @@
     "date": "2026-12-18",
     "name": "华为 WATCH FIT 5 Pro NKI-B29  丹霞橙 钛色铝合金表壳 橙色渐变尼龙表带",
     "qty": 1.0,
-    "origPrice": 1999.0,
-    "discPrice": 0.0,
+    "origPrice": 2349.0,
+    "discPrice": 350.0,
     "amount": 1999.0,
     "profit": 420.0,
     "gpr": 0.2101,
@@ -5338,9 +4960,9 @@
     "cost": 2916.0,
     "emp": "郑元坤C",
     "sku": "08.001.043.001.001",
-    "code": "LS028100472612120025",
-    "member": "骆旭东",
-    "phone": "132****6013"
+    "code": "LS028100472612120026",
+    "member": "张静",
+    "phone": "137****6535"
    },
    {
     "date": "2026-12-12",
@@ -5355,9 +4977,9 @@
     "cost": 2996.16,
     "emp": "郑元坤C",
     "sku": "08.001.043.001.001",
-    "code": "LS028100472612120025",
-    "member": "骆旭东",
-    "phone": "132****6013"
+    "code": "LS028100472612120026",
+    "member": "张静",
+    "phone": "137****6535"
    },
    {
     "date": "2026-12-12",
@@ -5825,7 +5447,7 @@
     "cost": 1223.0,
     "emp": "张梅",
     "sku": "08.001.040.002.002",
-    "code": "LS028100472612030008",
+    "code": "LS028100472612030007",
     "member": "单江毅",
     "phone": "136****5852"
    },
@@ -5886,8 +5508,8 @@
     "date": "2026-12-18",
     "name": "华为 FreeBuds SE2 T0016有线充 耳机  海岛蓝",
     "qty": 2.0,
-    "origPrice": 0.0,
-    "discPrice": 0.0,
+    "origPrice": 212.0,
+    "discPrice": 212.0,
     "amount": 0.0,
     "profit": -2.0,
     "gpr": null,
@@ -6074,11 +5696,28 @@
   ],
   "智慧办公": [
    {
+    "date": "2026-12-19",
+    "name": "华为 MateBook Pro HAD-W32  32GB+1TB  柔光版触屏拂晓粉(14.2英寸鸿蒙系统)",
+    "qty": 1.0,
+    "origPrice": 9499.0,
+    "discPrice": 0.0,
+    "amount": 9499.0,
+    "profit": 499.0,
+    "gpr": 0.0525,
+    "so": "",
+    "cost": 9000.0,
+    "emp": "郑元坤C",
+    "sku": "05.001.016.007.006",
+    "code": "LS028100472612190001",
+    "member": "李燕",
+    "phone": "153****3997"
+   },
+   {
     "date": "2026-12-18",
     "name": "华为 MatePad Air Z AST-W00 12GB+256GB  珊瑚橙",
     "qty": 1.0,
-    "origPrice": 3899.0,
-    "discPrice": 0.0,
+    "origPrice": 4399.0,
+    "discPrice": 500.0,
     "amount": 3899.0,
     "profit": 490.0,
     "gpr": 0.1257,
@@ -6351,8 +5990,8 @@
     "date": "2026-12-18",
     "name": "华为 FreeBuds SE2 T0016有线充 耳机  海岛蓝",
     "qty": 2.0,
-    "origPrice": 0.0,
-    "discPrice": 0.0,
+    "origPrice": 212.0,
+    "discPrice": 212.0,
     "amount": 0.0,
     "profit": -2.0,
     "gpr": null,
@@ -6368,8 +6007,8 @@
     "date": "2026-12-18",
     "name": "华为 WATCH Air KTA-B19 (白色易扣氟橡胶表带)浮光白",
     "qty": 1.0,
-    "origPrice": 2399.0,
-    "discPrice": 0.0,
+    "origPrice": 2499.0,
+    "discPrice": 100.0,
     "amount": 2399.0,
     "profit": 274.0,
     "gpr": 0.1142,
@@ -6385,8 +6024,8 @@
     "date": "2026-12-18",
     "name": "华为 WATCH Air KTA-B19 (黑色易扣氟橡胶表带)幻夜黑",
     "qty": 1.0,
-    "origPrice": 2399.0,
-    "discPrice": 0.0,
+    "origPrice": 2499.0,
+    "discPrice": 100.0,
     "amount": 2399.0,
     "profit": 274.0,
     "gpr": 0.1142,
@@ -6402,8 +6041,8 @@
     "date": "2026-12-18",
     "name": "华为 WATCH FIT 5 Pro NKI-B29  丹霞橙 钛色铝合金表壳 橙色渐变尼龙表带",
     "qty": 1.0,
-    "origPrice": 1999.0,
-    "discPrice": 0.0,
+    "origPrice": 2349.0,
+    "discPrice": 350.0,
     "amount": 1999.0,
     "profit": 420.0,
     "gpr": 0.2101,
@@ -6700,9 +6339,9 @@
     "cost": 2916.0,
     "emp": "郑元坤C",
     "sku": "08.001.043.001.001",
-    "code": "LS028100472612120025",
-    "member": "骆旭东",
-    "phone": "132****6013"
+    "code": "LS028100472612120026",
+    "member": "张静",
+    "phone": "137****6535"
    },
    {
     "date": "2026-12-12",
@@ -6717,9 +6356,9 @@
     "cost": 2996.16,
     "emp": "郑元坤C",
     "sku": "08.001.043.001.001",
-    "code": "LS028100472612120025",
-    "member": "骆旭东",
-    "phone": "132****6013"
+    "code": "LS028100472612120026",
+    "member": "张静",
+    "phone": "137****6535"
    },
    {
     "date": "2026-12-12",
@@ -7289,7 +6928,7 @@
     "cost": 1223.0,
     "emp": "张梅",
     "sku": "08.001.040.002.002",
-    "code": "LS028100472612030008",
+    "code": "LS028100472612030007",
     "member": "单江毅",
     "phone": "136****5852"
    },
@@ -7363,6 +7002,74 @@
    }
   ],
   "增值": [
+   {
+    "date": "2026-12-19",
+    "name": "星联优享（电信）-399",
+    "qty": -1.0,
+    "origPrice": -400.0,
+    "discPrice": 0.0,
+    "amount": -400.0,
+    "profit": 0.0,
+    "gpr": -0.0,
+    "so": "",
+    "cost": 0.0,
+    "emp": "李俊琪",
+    "sku": "15.005.020",
+    "code": "LS028100472612180003",
+    "member": "赵根平",
+    "phone": "135****4390"
+   },
+   {
+    "date": "2026-12-19",
+    "name": "COOYEE 华为Mate X6 一体镜头膜",
+    "qty": 1.0,
+    "origPrice": 99.0,
+    "discPrice": 0.0,
+    "amount": 99.0,
+    "profit": 75.19,
+    "gpr": 0.7595,
+    "so": "",
+    "cost": 23.81,
+    "emp": "郑元坤C",
+    "sku": "09.999.009.076",
+    "code": "LS028100472612190002",
+    "member": "王伟",
+    "phone": "180****1775"
+   },
+   {
+    "date": "2026-12-19",
+    "name": "COOYEE 华为Mate X6 热弯全胶钢化膜",
+    "qty": 1.0,
+    "origPrice": 99.0,
+    "discPrice": 0.0,
+    "amount": 99.0,
+    "profit": 61.26,
+    "gpr": 0.6188,
+    "so": "",
+    "cost": 37.74,
+    "emp": "郑元坤C",
+    "sku": "09.999.009.080",
+    "code": "LS028100472612190002",
+    "member": "王伟",
+    "phone": "180****1775"
+   },
+   {
+    "date": "2026-12-19",
+    "name": "Cooyee华为Nova15 Pro/Ultra高清钢化膜",
+    "qty": 1.0,
+    "origPrice": 100.0,
+    "discPrice": 0.0,
+    "amount": 100.0,
+    "profit": 81.01,
+    "gpr": 0.8101,
+    "so": "",
+    "cost": 18.99,
+    "emp": "郑元坤C",
+    "sku": "15.001.003.014",
+    "code": "LS028100472612190003",
+    "member": "王伟",
+    "phone": "180****1775"
+   },
    {
     "date": "2026-12-18",
     "name": "星联优享-499",
@@ -7571,6 +7278,23 @@
     "date": "2026-12-17",
     "name": "二手良品15码",
     "qty": 1.0,
+    "origPrice": 550.0,
+    "discPrice": 0.0,
+    "amount": 550.0,
+    "profit": 100.0,
+    "gpr": 0.1818,
+    "so": "",
+    "cost": 450.0,
+    "emp": "李俊琪",
+    "sku": "15.004.002.001",
+    "code": "LS028100472612170007",
+    "member": "张先生",
+    "phone": "153****1234"
+   },
+   {
+    "date": "2026-12-17",
+    "name": "二手良品15码",
+    "qty": 1.0,
     "origPrice": 4288.0,
     "discPrice": 188.0,
     "amount": 4100.0,
@@ -7595,23 +7319,6 @@
     "gpr": 0.1538,
     "so": "",
     "cost": 1100.0,
-    "emp": "李俊琪",
-    "sku": "15.004.002.001",
-    "code": "LS028100472612170007",
-    "member": "张先生",
-    "phone": "153****1234"
-   },
-   {
-    "date": "2026-12-17",
-    "name": "二手良品15码",
-    "qty": 1.0,
-    "origPrice": 550.0,
-    "discPrice": 0.0,
-    "amount": 550.0,
-    "profit": 100.0,
-    "gpr": 0.1818,
-    "so": "",
-    "cost": 450.0,
     "emp": "李俊琪",
     "sku": "15.004.002.001",
     "code": "LS028100472612170007",
@@ -7835,9 +7542,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.005.023",
-    "code": "LS028100472612160010",
-    "member": "翁娟妮",
-    "phone": "182****7376"
+    "code": "LS028100472612100021",
+    "member": "刘同武",
+    "phone": "133****0266"
    },
    {
     "date": "2026-12-16",
@@ -7903,9 +7610,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.005.023",
-    "code": "LS028100472612160010",
-    "member": "翁娟妮",
-    "phone": "182****7376"
+    "code": "LS028100472612100021",
+    "member": "刘同武",
+    "phone": "133****0266"
    },
    {
     "date": "2026-12-16",
@@ -8192,9 +7899,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.001.002.065",
-    "code": "LS028100472612130010",
-    "member": "田先生",
-    "phone": "180****8843"
+    "code": "LS028100472612130012",
+    "member": "任园",
+    "phone": "181****5888"
    },
    {
     "date": "2026-12-13",
@@ -8226,9 +7933,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.001.002.065",
-    "code": "LS028100472612130010",
-    "member": "田先生",
-    "phone": "180****8843"
+    "code": "LS028100472612130012",
+    "member": "任园",
+    "phone": "181****5888"
    },
    {
     "date": "2026-12-13",
@@ -8379,9 +8086,9 @@
     "cost": 37.99,
     "emp": "郑元坤C",
     "sku": "15.001.003.014",
-    "code": "LS028100472612120035",
-    "member": "李银娟",
-    "phone": "187****0998"
+    "code": "LS028100472612120034",
+    "member": "骆旭东",
+    "phone": "132****6013"
    },
    {
     "date": "2026-12-12",
@@ -8396,9 +8103,9 @@
     "cost": 43.97,
     "emp": "郑元坤C",
     "sku": "15.001.003.045",
-    "code": "LS028100472612120035",
-    "member": "李银娟",
-    "phone": "187****0998"
+    "code": "LS028100472612120034",
+    "member": "骆旭东",
+    "phone": "132****6013"
    },
    {
     "date": "2026-12-12",
@@ -8413,9 +8120,9 @@
     "cost": 37.99,
     "emp": "郑元坤C",
     "sku": "15.001.003.014",
-    "code": "LS028100472612120035",
-    "member": "李银娟",
-    "phone": "187****0998"
+    "code": "LS028100472612120034",
+    "member": "骆旭东",
+    "phone": "132****6013"
    },
    {
     "date": "2026-12-12",
@@ -8430,9 +8137,9 @@
     "cost": 38.0,
     "emp": "郑元坤C",
     "sku": "15.001.003.084",
-    "code": "LS028100472612120035",
-    "member": "李银娟",
-    "phone": "187****0998"
+    "code": "LS028100472612120034",
+    "member": "骆旭东",
+    "phone": "132****6013"
    },
    {
     "date": "2026-12-12",
@@ -9758,9 +9465,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.005.011",
-    "code": "LS028100472612060014",
-    "member": "程旭洲",
-    "phone": "180****2342"
+    "code": "LS028100472612060013",
+    "member": "赵雨",
+    "phone": "198****6299"
    },
    {
     "date": "2026-12-06",
@@ -9775,9 +9482,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.005.011",
-    "code": "LS028100472612060014",
-    "member": "程旭洲",
-    "phone": "180****2342"
+    "code": "LS028100472612060013",
+    "member": "赵雨",
+    "phone": "198****6299"
    },
    {
     "date": "2026-12-06",
@@ -10251,9 +9958,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.001.002.065",
-    "code": "LS028100472612040024",
-    "member": "穆可",
-    "phone": "186****3915"
+    "code": "LS028100472612040022",
+    "member": "李先生",
+    "phone": "186****3669"
    },
    {
     "date": "2026-12-04",
@@ -10319,9 +10026,9 @@
     "cost": 0.0,
     "emp": "张梅",
     "sku": "15.001.002.065",
-    "code": "LS028100472612040024",
-    "member": "穆可",
-    "phone": "186****3915"
+    "code": "LS028100472612040022",
+    "member": "李先生",
+    "phone": "186****3669"
    },
    {
     "date": "2026-12-04",
@@ -10744,9 +10451,9 @@
     "cost": 18.99,
     "emp": "乔玉宇",
     "sku": "15.001.003.014",
-    "code": "LS028100472612010019",
-    "member": "余篇勇",
-    "phone": "139****5913"
+    "code": "LS028100472612010009",
+    "member": "郭正存",
+    "phone": "189****3660"
    },
    {
     "date": "2026-12-01",
@@ -10829,319 +10536,49 @@
     "cost": 18.99,
     "emp": "乔玉宇",
     "sku": "15.001.003.014",
-    "code": "LS028100472612010019",
-    "member": "余篇勇",
-    "phone": "139****5913"
+    "code": "LS028100472612010009",
+    "member": "郭正存",
+    "phone": "189****3660"
    }
   ]
  },
  "dayDetails": [
   {
-   "code": "XSCK26121800523",
-   "type": "贴膜",
-   "emp": "乔玉宇",
-   "product": "DEVIA智能机(105*180mm)Ultra基础款TPU高清防爆膜",
-   "sku": "15.001.003.069",
-   "qty": 2.0,
-   "origPrice": 85.0,
+   "code": "XSCK26121900060",
+   "type": "权益系列",
+   "emp": "李俊琪",
+   "product": "星联优享（电信）-399",
+   "sku": "15.005.020",
+   "qty": -1.0,
+   "origPrice": -400.0,
    "discPrice": 0.0,
-   "amount": 85.0,
-   "profit": 80.6,
-   "cost": 4.4,
-   "gpr": 0.948235294117647,
+   "amount": -400.0,
+   "profit": 0.0,
+   "cost": 0.0,
+   "gpr": -0.0,
    "cat": "增值"
   },
   {
-   "code": "XSCK26121800706",
-   "type": "Mate90 Pro",
-   "emp": "乔玉宇",
-   "product": "华为 Mate90 Pro CMS-AL20  12GB+512GB  曜石黑",
-   "sku": "01.001.086.001.005",
+   "code": "XSCK26121900113",
+   "type": "MateBook Pro",
+   "emp": "郑元坤C",
+   "product": "华为 MateBook Pro HAD-W32  32GB+1TB  柔光版触屏拂晓粉(14.2英寸鸿蒙系统)",
+   "sku": "05.001.016.007.006",
    "qty": 1.0,
-   "origPrice": 7499.0,
+   "origPrice": 9499.0,
    "discPrice": 0.0,
-   "amount": 7499.0,
-   "profit": 619.0,
-   "cost": 6880.0,
-   "gpr": 0.0825443392452327,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800706",
-   "type": "华为",
-   "emp": "乔玉宇",
-   "product": "华为-手提袋-中",
-   "sku": "17.002.001.002",
-   "qty": 3.0,
-   "origPrice": 0.0,
-   "discPrice": 0.0,
-   "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
-   "gpr": null,
-   "cat": "其他"
-  },
-  {
-   "code": "XSCK26121800713",
-   "type": "麦芒50",
-   "emp": "乔玉宇",
-   "product": "麦芒50 YEW-AL90  8GB+512GB  寰宇红",
-   "sku": "01.001.096.001.003",
-   "qty": 1.0,
-   "origPrice": 2999.0,
-   "discPrice": 0.0,
-   "amount": 2999.0,
-   "profit": 396.0,
-   "cost": 2603.0,
-   "gpr": 0.13204401467155719,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800713",
-   "type": "华为",
-   "emp": "乔玉宇",
-   "product": "华为-手提袋-中",
-   "sku": "17.002.001.002",
-   "qty": 2.0,
-   "origPrice": 0.0,
-   "discPrice": 0.0,
-   "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
-   "gpr": null,
-   "cat": "其他"
-  },
-  {
-   "code": "XSCK26121800599",
-   "type": "Pura90",
-   "emp": "张梅",
-   "product": "华为 Pura90 KEE-AL00  12GB+512GB  丝绒黑",
-   "sku": "01.001.075.001.002",
-   "qty": 1.0,
-   "origPrice": 4899.0,
-   "discPrice": 0.0,
-   "amount": 4899.0,
-   "profit": 479.0,
-   "cost": 4420.0,
-   "gpr": 0.09777505613390487,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800602",
-   "type": "Pura90",
-   "emp": "张梅",
-   "product": "华为 Pura90 KEE-AL00  12GB+512GB  丝绒黑",
-   "sku": "01.001.075.001.002",
-   "qty": 1.0,
-   "origPrice": 4899.0,
-   "discPrice": 0.0,
-   "amount": 4899.0,
-   "profit": 479.0,
-   "cost": 4420.0,
-   "gpr": 0.09777505613390487,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800608",
-   "type": "MateX8",
-   "emp": "张梅",
-   "product": "华为 MateX8 典藏版 SKY-AL00  16GB+512GB  丹霞锦",
-   "sku": "01.001.095.002.009",
-   "qty": 1.0,
-   "origPrice": 15999.0,
-   "discPrice": 0.0,
-   "amount": 15999.0,
-   "profit": 1439.0,
-   "cost": 14560.0,
-   "gpr": 0.08994312144509031,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800608",
-   "type": "权益系列",
-   "emp": "张梅",
-   "product": "星联优享-499",
-   "sku": "15.005.011",
-   "qty": 1.0,
-   "origPrice": 499.0,
-   "discPrice": 0.0,
-   "amount": 499.0,
+   "amount": 9499.0,
    "profit": 499.0,
-   "cost": 0.0,
-   "gpr": 1.0,
-   "cat": "增值"
+   "cost": 9000.0,
+   "gpr": 0.05253184545741657,
+   "cat": "PC"
   },
   {
-   "code": "XSCK26121800658",
-   "type": "WATCH Air",
-   "emp": "张梅",
-   "product": "华为 WATCH Air KTA-B19 (白色易扣氟橡胶表带)浮光白",
-   "sku": "08.001.045.001.005",
-   "qty": 1.0,
-   "origPrice": 2399.0,
-   "discPrice": 0.0,
-   "amount": 2399.0,
-   "profit": 274.0,
-   "cost": 2125.0,
-   "gpr": 0.11421425593997499,
-   "cat": "穿戴"
-  },
-  {
-   "code": "XSCK26121800660",
-   "type": "WATCH Air",
-   "emp": "张梅",
-   "product": "华为 WATCH Air KTA-B19 (黑色易扣氟橡胶表带)幻夜黑",
-   "sku": "08.001.045.001.004",
-   "qty": 1.0,
-   "origPrice": 2399.0,
-   "discPrice": 0.0,
-   "amount": 2399.0,
-   "profit": 274.0,
-   "cost": 2125.0,
-   "gpr": 0.11421425593997499,
-   "cat": "穿戴"
-  },
-  {
-   "code": "XSCK26121800687",
-   "type": "权益系列",
-   "emp": "张梅",
-   "product": "星联尊享-1000",
-   "sku": "15.005.023",
-   "qty": 1.0,
-   "origPrice": 400.0,
-   "discPrice": 0.0,
-   "amount": 400.0,
-   "profit": 400.0,
-   "cost": 0.0,
-   "gpr": 1.0,
-   "cat": "增值"
-  },
-  {
-   "code": "XSCK26121800687",
-   "type": "贴膜",
-   "emp": "张梅",
-   "product": "Cooyee华为Nova15 Pro一体镜头膜带定位器",
-   "sku": "15.001.003.016",
-   "qty": 2.0,
-   "origPrice": 200.0,
-   "discPrice": 0.0,
-   "amount": 200.0,
-   "profit": 152.0,
-   "cost": 48.0,
-   "gpr": 0.76,
-   "cat": "增值"
-  },
-  {
-   "code": "XSCK26121800223",
-   "type": "FreeBuds SE2",
-   "emp": "李俊琪",
-   "product": "华为 FreeBuds SE2 T0016有线充 耳机  海岛蓝",
-   "sku": "07.001.019.001.001",
-   "qty": 2.0,
-   "origPrice": 0.0,
-   "discPrice": 0.0,
-   "amount": 0.0,
-   "profit": -2.0,
-   "cost": 2.0,
-   "gpr": null,
-   "cat": "音频"
-  },
-  {
-   "code": "XSCK26121800223",
-   "type": "电源类",
-   "emp": "李俊琪",
-   "product": "华为 多协议超级快充移动电源10000mAh(Max 22.5W SE)P0008 Max 22.5W SE黑色",
-   "sku": "09.001.001.017.001",
-   "qty": 50.0,
-   "origPrice": 6250.0,
-   "discPrice": 0.0,
-   "amount": 6250.0,
-   "profit": 600.0,
-   "cost": 5650.0,
-   "gpr": 0.096,
-   "cat": "其他"
-  },
-  {
-   "code": "XSCK26121800223",
-   "type": "电源类",
-   "emp": "李俊琪",
-   "product": "华为 多协议超级快充移动电源10000mAh(Max 22.5W SE)P0008 Max 22.5W SE白色",
-   "sku": "09.001.001.017.002",
-   "qty": 50.0,
-   "origPrice": 6250.0,
-   "discPrice": 0.0,
-   "amount": 6250.0,
-   "profit": 600.0,
-   "cost": 5650.0,
-   "gpr": 0.096,
-   "cat": "其他"
-  },
-  {
-   "code": "XSCK26121800412",
-   "type": "权益系列",
-   "emp": "李俊琪",
-   "product": "星联优享-499",
-   "sku": "15.005.011",
-   "qty": 1.0,
-   "origPrice": 500.0,
-   "discPrice": 0.0,
-   "amount": 500.0,
-   "profit": 500.0,
-   "cost": 0.0,
-   "gpr": 1.0,
-   "cat": "增值"
-  },
-  {
-   "code": "XSCK26121800754",
-   "type": "Pura X View",
-   "emp": "李俊琪",
-   "product": "华为 PuraX View VOL-AL00  12GB+256GB  零度白",
-   "sku": "01.001.083.001.005",
-   "qty": 1.0,
-   "origPrice": 5899.0,
-   "discPrice": 0.0,
-   "amount": 5899.0,
-   "profit": 799.0,
-   "cost": 5100.0,
-   "gpr": 0.13544668587896252,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121801016",
-   "type": "WATCH FIT 5 Pro",
-   "emp": "李俊琪",
-   "product": "华为 WATCH FIT 5 Pro NKI-B29  丹霞橙 钛色铝合金表壳 橙色渐变尼龙表带",
-   "sku": "08.001.037.001.001",
-   "qty": 1.0,
-   "origPrice": 1999.0,
-   "discPrice": 0.0,
-   "amount": 1999.0,
-   "profit": 420.0,
-   "cost": 1737.0,
-   "gpr": 0.21010505252626313,
-   "cat": "穿戴"
-  },
-  {
-   "code": "XSCK26121801028",
-   "type": "Watch GT7 Pro",
-   "emp": "李俊琪",
-   "product": "华为 Watch GT7 Pro TUM-B49 46mm(黑色易扣氟橡胶表带) 碳晶黑",
-   "sku": "08.001.041.001.003",
-   "qty": 1.0,
-   "origPrice": 2688.0,
-   "discPrice": 0.0,
-   "amount": 2688.0,
-   "profit": 537.0,
-   "cost": 2151.0,
-   "gpr": 0.19977678571428573,
-   "cat": "穿戴"
-  },
-  {
-   "code": "XSCK26121801038",
-   "type": "UIM卡",
-   "emp": "李俊琪",
-   "product": "5G半成卡",
-   "sku": "10.007.002",
+   "code": "XSCK26121900113",
+   "type": "华为",
+   "emp": "郑元坤C",
+   "product": "华为-手提袋-中",
+   "sku": "17.002.001.002",
    "qty": 1.0,
    "origPrice": 0.0,
    "discPrice": 0.0,
@@ -11149,85 +10586,40 @@
    "profit": 0.0,
    "cost": 0.0,
    "gpr": null,
+   "cat": "其他"
+  },
+  {
+   "code": "XSCK26121900115",
+   "type": "贴膜",
+   "emp": "郑元坤C",
+   "product": "COOYEE 华为Mate X6 一体镜头膜",
+   "sku": "09.999.009.076",
+   "qty": 1.0,
+   "origPrice": 99.0,
+   "discPrice": 0.0,
+   "amount": 99.0,
+   "profit": 75.19,
+   "cost": 23.81,
+   "gpr": 0.7594949494949494,
    "cat": "增值"
   },
   {
-   "code": "XSCK26121801038",
-   "type": "合约入网",
-   "emp": "李俊琪",
-   "product": "单卡新入网-购机赠费",
-   "sku": "10.001.002.003",
+   "code": "XSCK26121900115",
+   "type": "贴膜",
+   "emp": "郑元坤C",
+   "product": "COOYEE 华为Mate X6 热弯全胶钢化膜",
+   "sku": "09.999.009.080",
    "qty": 1.0,
-   "origPrice": 399.0,
+   "origPrice": 99.0,
    "discPrice": 0.0,
-   "amount": 399.0,
-   "profit": 1596.0,
-   "cost": 0.0,
-   "gpr": 4.0,
+   "amount": 99.0,
+   "profit": 61.26,
+   "cost": 37.74,
+   "gpr": 0.6187878787878788,
    "cat": "增值"
   },
   {
-   "code": "XSCK26121800245",
-   "type": "nova14活力版",
-   "emp": "田蕊",
-   "product": "华为 nova14活力版 TYR-AL00  256GB  凝霜白",
-   "sku": "01.001.047.001.002",
-   "qty": 1.0,
-   "origPrice": 1300.0,
-   "discPrice": 0.0,
-   "amount": 1300.0,
-   "profit": -521.01,
-   "cost": 1821.01,
-   "gpr": -0.4007769230769231,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800583",
-   "type": "Pocket2",
-   "emp": "田蕊",
-   "product": "华为 Pocket2 艺术定制版 LEM-AL00 16GB+1TB 蓝梦",
-   "sku": "01.001.013.004.001",
-   "qty": 1.0,
-   "origPrice": 4250.0,
-   "discPrice": 0.0,
-   "amount": 4250.0,
-   "profit": -4550.0,
-   "cost": 8800.0,
-   "gpr": -1.0705882352941176,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800626",
-   "type": "麦芒50",
-   "emp": "郑元坤C",
-   "product": "麦芒50 YEW-AL90  8GB+512GB  曜金黑",
-   "sku": "01.001.096.001.002",
-   "qty": 1.0,
-   "origPrice": 3099.0,
-   "discPrice": 0.0,
-   "amount": 3099.0,
-   "profit": 496.0,
-   "cost": 2603.0,
-   "gpr": 0.1600516295579219,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800656",
-   "type": "麦芒50",
-   "emp": "郑元坤C",
-   "product": "麦芒50 YEW-AL90  8GB+256GB  曜金黑",
-   "sku": "01.001.096.001.005",
-   "qty": 1.0,
-   "origPrice": 2499.0,
-   "discPrice": 0.0,
-   "amount": 2499.0,
-   "profit": 316.0,
-   "cost": 2183.0,
-   "gpr": 0.12645058023209282,
-   "cat": "手机"
-  },
-  {
-   "code": "XSCK26121800719",
+   "code": "XSCK26121900146",
    "type": "贴膜",
    "emp": "郑元坤C",
    "product": "Cooyee华为Nova15 Pro/Ultra高清钢化膜",
@@ -11240,26 +10632,11 @@
    "cost": 18.99,
    "gpr": 0.8101,
    "cat": "增值"
-  },
-  {
-   "code": "XSCK26121801071",
-   "type": "MatePad Air Z",
-   "emp": "郑元坤C",
-   "product": "华为 MatePad Air Z AST-W00 12GB+256GB  珊瑚橙",
-   "sku": "06.001.022.001.004",
-   "qty": 1.0,
-   "origPrice": 3899.0,
-   "discPrice": 0.0,
-   "amount": 3899.0,
-   "profit": 490.0,
-   "cost": 3784.0,
-   "gpr": 0.12567324955116696,
-   "cat": "平板"
   }
  ],
  "qudao": {
-  "timeDate": "2026-12-18",
-  "timeRate": 0.5806451612903226,
+  "timeDate": "2026-12-19",
+  "timeRate": 0.6129032258064516,
   "total": {
    "task": 153600.0,
    "done": 188878.0,
@@ -11666,21 +11043,6 @@
       "cost": 5100.0
      },
      {
-      "date": "2026-12-09",
-      "code": "LS028100472612060001",
-      "product": "华为 Mate90 Air SUP-AL91  12GB+512GB  曜石黑",
-      "sku": "01.001.094.001.004",
-      "qty": -1.0,
-      "amount": -5799.0,
-      "member": "杨刘刚",
-      "phone": "152****9645",
-      "origPrice": -5999.0,
-      "discPrice": -200.0,
-      "profit": -674.0,
-      "gpr": 0.1162,
-      "cost": -5125.0
-     },
-     {
       "date": "2026-12-05",
       "code": "LS028100472612050009",
       "product": "华为 Mate90 Air SUP-AL91  12GB+512GB  曜石黑",
@@ -11694,6 +11056,21 @@
       "profit": 674.0,
       "gpr": 0.1162,
       "cost": 5125.0
+     },
+     {
+      "date": "2026-12-09",
+      "code": "LS028100472612060001",
+      "product": "华为 Mate90 Air SUP-AL91  12GB+512GB  曜石黑",
+      "sku": "01.001.094.001.004",
+      "qty": -1.0,
+      "amount": -5799.0,
+      "member": "杨刘刚",
+      "phone": "152****9645",
+      "origPrice": -5999.0,
+      "discPrice": -200.0,
+      "profit": -674.0,
+      "gpr": 0.1162,
+      "cost": -5125.0
      },
      {
       "date": "2026-12-04",
@@ -11816,41 +11193,6 @@
       "cost": 0.0
      },
      {
-      "date": "2026-12-04",
-      "code": "LS028100472612040026",
-      "product": "华为-手提袋-中",
-      "sku": "17.002.001.002",
-      "qty": 1.0,
-      "amount": 0.0,
-      "member": "乔玉宇",
-      "phone": "173****0520"
-     },
-     {
-      "date": "2026-12-05",
-      "code": "LS028100472612050013",
-      "product": "华为-手提袋-中",
-      "sku": "17.002.001.002",
-      "qty": 1.0,
-      "amount": 0.0,
-      "member": "齐依朵",
-      "phone": "153****4783"
-     },
-     {
-      "date": "2026-12-09",
-      "code": "LS028100472612090006",
-      "product": "Cooyee华为 Mate Xt2高清钢化膜",
-      "sku": "17.002.001.002",
-      "qty": 2.0,
-      "amount": 0.0,
-      "member": "张恩",
-      "phone": "182****9735",
-      "origPrice": 198.0,
-      "discPrice": 198.0,
-      "profit": -38.0,
-      "gpr": null,
-      "cost": 38.0
-     },
-     {
       "date": "2026-12-05",
       "code": "LS028100472612050009",
       "product": "华为-手提袋-中",
@@ -11919,6 +11261,41 @@
       "amount": 0.0,
       "member": "史涛",
       "phone": "153****5535"
+     },
+     {
+      "date": "2026-12-04",
+      "code": "LS028100472612040026",
+      "product": "华为-手提袋-中",
+      "sku": "17.002.001.002",
+      "qty": 1.0,
+      "amount": 0.0,
+      "member": "乔玉宇",
+      "phone": "173****0520"
+     },
+     {
+      "date": "2026-12-05",
+      "code": "LS028100472612050013",
+      "product": "华为-手提袋-中",
+      "sku": "17.002.001.002",
+      "qty": 1.0,
+      "amount": 0.0,
+      "member": "齐依朵",
+      "phone": "153****4783"
+     },
+     {
+      "date": "2026-12-09",
+      "code": "LS028100472612090006",
+      "product": "Cooyee华为 Mate Xt2高清钢化膜",
+      "sku": "17.002.001.002",
+      "qty": 2.0,
+      "amount": 0.0,
+      "member": "张恩",
+      "phone": "182****9735",
+      "origPrice": 198.0,
+      "discPrice": 198.0,
+      "profit": -38.0,
+      "gpr": null,
+      "cost": 38.0
      }
     ]
    },
