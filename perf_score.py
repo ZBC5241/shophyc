@@ -33,6 +33,8 @@
     res = compute_perf("/path/华阳城10月任务进度.xlsx")   # -> {姓名: 分数 or None}
 """
 import openpyxl
+from hyc_taskmap import norm_name  # 【18号 2026-12-21 修复】业务员旧名归一（张梅B→张梅）：明细行是旧名，任务表名单是新名，
+# 聚合前必须归一，否则张梅整片销售明细被跳过 → 绩效只剩保底分（实测张梅 20 分，正确应 90+）。
 
 # 权重（个人表 M4:M11）
 W = [35, 15, 20, 5, 5, 5, 5, 5]
@@ -93,7 +95,7 @@ def compute_perf(xlsx):
     if "XS" in wb.sheetnames:
         xs = wb["XS"]
         for row in range(2, xs.max_row + 1):
-            who = str(xs.cell(row, 16).value or "").strip()   # P 业务员
+            who = norm_name(str(xs.cell(row, 16).value or "").strip())   # P 业务员（旧名归一：张梅B→张梅）
             if who not in agg:
                 continue
             qty = _num(xs.cell(row, 9).value) or 0.0          # I 数量
@@ -119,7 +121,7 @@ def compute_perf(xlsx):
     if "太力回收" in wb.sheetnames:
         tl = wb["太力回收"]
         for row in range(2, tl.max_row + 1):
-            who = str(tl.cell(row, 22).value or "").strip()   # V 销售员
+            who = norm_name(str(tl.cell(row, 22).value or "").strip())   # V 销售员（旧名归一：张梅B→张梅）
             if who in taili:
                 taili[who] += _num(tl.cell(row, 29).value) or 0.0   # AC 回收价
 
