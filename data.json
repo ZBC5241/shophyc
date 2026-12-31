@@ -10,7 +10,7 @@
   "isToday": true,
   "lagDays": 0,
   "todayLabel": "12-31",
-  "fetchTime": "20:13",
+  "fetchTime": "20:38",
   "employees": [
    "张梅",
    "李俊琪",
@@ -21,15 +21,15 @@
   "sourceFile": "华阳城门店毛利明细表-华为终端.xlsx",
   "sourceRows": 932,
   "dayRows": 48,
-  "generatedAt": "2026-12-31 20:13:59"
+  "generatedAt": "2026-12-31 20:38:59"
  },
  "store": {
   "performance": {
    "毛利": {
     "task": 280000.0,
-    "done": 335717.01,
-    "gap": 55717.01000000001,
-    "rate": 1.1989893214285714
+    "done": 297052.82,
+    "gap": 17052.820000000007,
+    "rate": 1.0609029285714286
    },
    "手机": {
     "task": 220.0,
@@ -85,7 +85,7 @@
     "gap": 332491.36000000034,
     "rate": 1.158329219047619
    },
-   "绩效": 74.2112534
+   "绩效": 72.0645784
   },
   "qcs": {
    "合约": {
@@ -130,15 +130,15 @@
    },
    "增值": {
     "task": 83000.0,
-    "done": 82757.57,
-    "gap": -242.42999999999302,
-    "rate": 0.9970791566265061
+    "done": 82006.09,
+    "gap": -993.9100000000035,
+    "rate": 0.9880251807228915
    },
    "健康度": {
     "coupon": 89913.13,
-    "ratio": 0.2678241713161928,
-    "grossMargin": 0.1380136495119966,
-    "增值率": 0.03402173235262796
+    "ratio": 0.30268398057961543,
+    "grossMargin": 0.1221187564670322,
+    "增值率": 0.033712798059023726
    },
    "星联会员": {
     "优享": 55.0,
@@ -148,8 +148,8 @@
   },
   "dailyDone": {
    "手机": 11.0,
-   "毛利": 46225.490000000005,
-   "增值": 362.28999999999996,
+   "毛利": 7561.299999999999,
+   "增值": -389.18999999999994,
    "智慧办公": 0.0,
    "音频穿戴": 6.0,
    "HD": 0.0,
@@ -163,8 +163,8 @@
   },
   "dailyGap": {
    "手机": 7.0,
-   "毛利": 23796.0,
-   "增值": 15506.0,
+   "毛利": 45085.0,
+   "增值": 15581.0,
    "智慧办公": 5.0,
    "音频穿戴": 37.0,
    "HD": 1.0,
@@ -181,9 +181,9 @@
    "performance": {
     "毛利": {
      "task": 70000.0,
-     "done": 129937.57,
-     "gap": 59937.57000000001,
-     "rate": 1.856251
+     "done": 113237.86,
+     "gap": 43237.86,
+     "rate": 1.6176837142857143
     },
     "手机": {
      "task": 55.0,
@@ -290,8 +290,8 @@
     },
     "健康度": {
      "coupon": 25606.940000000002,
-     "ratio": 0.19707110114495754,
-     "grossMargin": 0.14521330382581962,
+     "ratio": 0.2261340862499521,
+     "grossMargin": 0.12655034081956146,
      "增值率": 0.03432266784961359
     },
     "星联会员": {
@@ -302,7 +302,7 @@
    },
    "dailyDone": {
     "手机": 3.0,
-    "毛利": 19406.4,
+    "毛利": 2706.69,
     "增值": 0.0,
     "智慧办公": 0.0,
     "音频穿戴": 3.0,
@@ -487,9 +487,9 @@
    "performance": {
     "毛利": {
      "task": 70000.0,
-     "done": 56411.04,
-     "gap": -13588.96,
-     "rate": 0.805872
+     "done": 48932.04,
+     "gap": -21067.96,
+     "rate": 0.6990291428571429
     },
     "手机": {
      "task": 55.0,
@@ -545,7 +545,7 @@
      "gap": -150842.96999999997,
      "rate": 0.7126800571428572
     },
-    "绩效": 79.715829
+    "绩效": 75.976329
    },
    "qcs": {
     "合约": {
@@ -596,8 +596,8 @@
     },
     "健康度": {
      "coupon": 16288.86,
-     "ratio": 0.28875305259396034,
-     "grossMargin": 0.15076835520102347,
+     "ratio": 0.332887408740776,
+     "grossMargin": 0.13077942167757745,
      "增值率": 0.036779584229648186
     },
     "星联会员": {
@@ -608,7 +608,7 @@
    },
    "dailyDone": {
     "手机": 1.0,
-    "毛利": 8487.0,
+    "毛利": 1008.0,
     "增值": 0.0,
     "智慧办公": 0.0,
     "音频穿戴": 1.0,
@@ -623,7 +623,7 @@
    },
    "dailyGap": {
     "手机": 0,
-    "毛利": 13589.0,
+    "毛利": 21068.0,
     "增值": 8239.0,
     "智慧办公": 3.0,
     "音频穿戴": 17.0,
@@ -640,9 +640,9 @@
    "performance": {
     "毛利": {
      "task": 70000.0,
-     "done": 59793.04000000001,
-     "gap": -10206.959999999992,
-     "rate": 0.8541862857142858
+     "done": 45983.360000000015,
+     "gap": -24016.639999999985,
+     "rate": 0.6569051428571431
     },
     "手机": {
      "task": 55.0,
@@ -698,7 +698,7 @@
      "gap": -182940.08999999997,
      "rate": 0.6515426857142858
     },
-    "绩效": 81.340438
+    "绩效": 74.346563
    },
    "qcs": {
     "合约": {
@@ -743,15 +743,15 @@
     },
     "增值": {
      "task": 17000.0,
-     "done": 9733.77,
-     "gap": -7266.23,
-     "rate": 0.5725747058823529
+     "done": 9658.09,
+     "gap": -7341.91,
+     "rate": 0.5681229411764706
     },
     "健康度": {
      "coupon": 8356.99,
-     "ratio": 0.1397652636494147,
-     "grossMargin": 0.1748028291301369,
-     "增值率": 0.028456330939220557
+     "ratio": 0.18173943791841216,
+     "grossMargin": 0.13443072004550316,
+     "增值率": 0.02823508314669205
     },
     "星联会员": {
      "优享": 4.0,
@@ -761,8 +761,8 @@
    },
    "dailyDone": {
     "手机": 7.0,
-    "毛利": 18178.83,
-    "增值": 613.03,
+    "毛利": 4369.15,
+    "增值": 537.35,
     "智慧办公": 0.0,
     "音频穿戴": 1.0,
     "HD": 0.0,
@@ -776,8 +776,8 @@
    },
    "dailyGap": {
     "手机": 7.0,
-    "毛利": 10207.0,
-    "增值": 7267.0,
+    "毛利": 24017.0,
+    "增值": 7342.0,
     "智慧办公": 2.0,
     "音频穿戴": 20.0,
     "HD": 0,
@@ -793,8 +793,8 @@
    "performance": {
     "毛利": {
      "task": 0.0,
-     "done": -9403.460000000003,
-     "gap": -9403.460000000003,
+     "done": -10079.260000000002,
+     "gap": -10079.260000000002,
      "rate": null
     },
     "手机": {
@@ -896,15 +896,15 @@
     },
     "增值": {
      "task": 0.0,
-     "done": -854.4100000000001,
-     "gap": -854.4100000000001,
+     "done": -1530.2100000000003,
+     "gap": -1530.2100000000003,
      "rate": null
     },
     "健康度": {
      "coupon": 13260.8,
-     "ratio": -1.4102043290448405,
-     "grossMargin": -0.20544625515338352,
-     "增值率": -0.018667100712461412
+     "ratio": -1.315652141129408,
+     "grossMargin": -0.2202110948222561,
+     "增值率": -0.033431940381334
     },
     "星联会员": {
      "优享": 0.0,
@@ -914,8 +914,8 @@
    },
    "dailyDone": {
     "手机": 0.0,
-    "毛利": -250.74,
-    "增值": -250.74,
+    "毛利": -926.54,
+    "增值": -926.54,
     "智慧办公": 0.0,
     "音频穿戴": 0.0,
     "HD": 0.0,
@@ -1055,11 +1055,11 @@
   "people": [
    {
     "name": "张梅",
-    "score": 1.6491445,
+    "score": 1.5298608571428571,
     "毛利": {
-     "done": 129937.57,
+     "done": 113237.86,
      "task": 70000.0,
-     "rate": 1.856251
+     "rate": 1.6176837142857143
     },
     "手机": {
      "done": 81.0,
@@ -1071,8 +1071,8 @@
      "task": 22000.0,
      "rate": 1.3960040909090905
     },
-    "毛利率": 0.14521330382581962,
-    "券占比": 0.19707110114495754,
+    "毛利率": 0.12655034081956146,
+    "券占比": 0.2261340862499521,
     "strong": [
      "手机",
      "电脑",
@@ -1080,7 +1080,7 @@
      "穿戴"
     ],
     "weak": [],
-    "todayGross": 19406.4,
+    "todayGross": 2706.69,
     "todayPhone": 3.0,
     "rank": 1,
     "level": "good"
@@ -1119,11 +1119,11 @@
    },
    {
     "name": "郑元坤C",
-    "score": 0.828039090909091,
+    "score": 0.7746176623376625,
     "毛利": {
-     "done": 56411.04,
+     "done": 48932.04,
      "task": 70000.0,
-     "rate": 0.805872
+     "rate": 0.6990291428571429
     },
     "手机": {
      "done": 55.0,
@@ -1135,8 +1135,8 @@
      "task": 22000.0,
      "rate": 0.6255154545454548
     },
-    "毛利率": 0.15076835520102347,
-    "券占比": 0.28875305259396034,
+    "毛利率": 0.13077942167757745,
+    "券占比": 0.332887408740776,
     "strong": [
      "手机"
     ],
@@ -1145,18 +1145,18 @@
      "音频",
      "HD 智慧屏"
     ],
-    "todayGross": 8487.0,
+    "todayGross": 1008.0,
     "todayPhone": 1.0,
     "rank": 3,
     "level": "warn"
    },
    {
     "name": "乔玉宇",
-    "score": 0.8034262658517952,
+    "score": 0.7038953414820474,
     "毛利": {
-     "done": 59793.04000000001,
+     "done": 45983.360000000015,
      "task": 70000.0,
-     "rate": 0.8541862857142858
+     "rate": 0.6569051428571431
     },
     "手机": {
      "done": 48.0,
@@ -1164,12 +1164,12 @@
      "rate": 0.8727272727272727
     },
     "增值": {
-     "done": 9733.77,
+     "done": 9658.09,
      "task": 17000.0,
-     "rate": 0.5725747058823529
+     "rate": 0.5681229411764706
     },
-    "毛利率": 0.1748028291301369,
-    "券占比": 0.1397652636494147,
+    "毛利率": 0.13443072004550316,
+    "券占比": 0.18173943791841216,
     "strong": [
      "平板"
     ],
@@ -1177,7 +1177,7 @@
      "电脑",
      "穿戴"
     ],
-    "todayGross": 18178.83,
+    "todayGross": 4369.15,
     "todayPhone": 7.0,
     "rank": 4,
     "level": "warn"
@@ -1186,19 +1186,19 @@
   "today": {
    "sold": [
     {
-     "name": "张梅",
-     "orders": 6,
-     "gross": 19406.4
-    },
-    {
      "name": "乔玉宇",
      "orders": 20,
-     "gross": 18178.83
+     "gross": 4369.15
+    },
+    {
+     "name": "张梅",
+     "orders": 6,
+     "gross": 2706.69
     },
     {
      "name": "郑元坤C",
      "orders": 2,
-     "gross": 8487.0
+     "gross": 1008.0
     },
     {
      "name": "李俊琪",
@@ -1208,12 +1208,12 @@
     {
      "name": "田蕊",
      "orders": 19,
-     "gross": -250.74
+     "gross": -926.54
     }
    ],
    "idle": [],
    "totalOrders": 48,
-   "totalGross": 46225.490000000005
+   "totalGross": 7561.299999999999
   },
   "advices": [
    {
@@ -1232,7 +1232,13 @@
     "level": "good",
     "icon": "🏆",
     "title": "本月标杆",
-    "body": "张梅 综合进度领先（毛利 186%、手机 147%）。让他在早会讲两句怎么谈的，比店长讲管用。"
+    "body": "张梅 综合进度领先（毛利 162%、手机 147%）。让他在早会讲两句怎么谈的，比店长讲管用。"
+   },
+   {
+    "level": "warn",
+    "icon": "💰",
+    "title": "毛利率偏低",
+    "body": "全店毛利率 12.2%，低于 13% 参考线。优惠券占比 30% 偏高，多推增值和配件搭售，比单纯冲机器数划算。"
    },
    {
     "level": "good",
@@ -1254,9 +1260,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 7899.0,
-     "profit": 8199.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 804.0,
+     "cost": 7395.0,
+     "costRatio": 0.9361944549943031,
      "cat": "手机",
      "isReturn": false,
      "isBundle": true
@@ -1290,9 +1296,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 3499.0,
-     "profit": 3599.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 499.0,
+     "cost": 3100.0,
+     "costRatio": 0.8859674192626464,
      "cat": "手机",
      "isReturn": false,
      "isBundle": true
@@ -1344,9 +1350,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 2399.0,
-     "profit": 2399.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 383.0,
+     "cost": 2016.0,
+     "costRatio": 0.8403501458941226,
      "cat": "手机",
      "isReturn": false,
      "isBundle": true
@@ -1380,9 +1386,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 1588.0,
-     "profit": 1693.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 470.0,
+     "cost": 1223.0,
+     "costRatio": 0.7701511335012594,
      "cat": "穿戴",
      "isReturn": false,
      "isBundle": true
@@ -1434,9 +1440,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 100.0,
-     "profit": 100.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 81.04,
+     "cost": 18.96,
+     "costRatio": 0.18960000000000002,
      "cat": "增值",
      "isReturn": false,
      "isBundle": true
@@ -1452,9 +1458,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 100.0,
-     "profit": 100.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 83.0,
+     "cost": 17.0,
+     "costRatio": 0.17,
      "cat": "增值",
      "isReturn": false,
      "isBundle": true
@@ -1470,9 +1476,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 99.0,
-     "profit": 99.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 61.48,
+     "cost": 37.52,
+     "costRatio": 0.37898989898989904,
      "cat": "增值",
      "isReturn": false,
      "isBundle": true
@@ -1488,9 +1494,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 71.0,
-     "profit": 71.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 68.8,
+     "cost": 2.2,
+     "costRatio": 0.03098591549295775,
      "cat": "增值",
      "isReturn": false,
      "isBundle": true
@@ -1614,9 +1620,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 5399.0,
-     "profit": 5699.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 599.0,
+     "cost": 5100.0,
+     "costRatio": 0.9446193739581404,
      "cat": "手机",
      "isReturn": false,
      "isBundle": false
@@ -1632,9 +1638,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 5399.0,
-     "profit": 5699.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 512.87,
+     "cost": 5186.13,
+     "costRatio": 0.9605723282089276,
      "cat": "手机",
      "isReturn": false,
      "isBundle": false
@@ -1668,9 +1674,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 3389.0,
-     "profit": 3599.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 602.84,
+     "cost": 2996.16,
+     "costRatio": 0.8840838005311301,
      "cat": "穿戴",
      "isReturn": false,
      "isBundle": false
@@ -1686,9 +1692,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 2599.0,
-     "profit": 2809.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 460.0,
+     "cost": 2349.0,
+     "costRatio": 0.9038091573682185,
      "cat": "穿戴",
      "isReturn": false,
      "isBundle": false
@@ -1704,9 +1710,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 1049.0,
-     "profit": 1049.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": -19.42,
+     "cost": 1068.42,
+     "costRatio": 1.018512869399428,
      "cat": "音频",
      "isReturn": false,
      "isBundle": false
@@ -1740,8 +1746,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -37.52,
+     "cost": 37.52,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1758,8 +1764,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -37.52,
+     "cost": 37.52,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1776,8 +1782,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -37.52,
+     "cost": 37.52,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1794,8 +1800,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -34.0,
+     "cost": 34.0,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1812,8 +1818,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -17.0,
+     "cost": 17.0,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1830,8 +1836,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -21.16,
+     "cost": 21.16,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1866,8 +1872,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -56.89,
+     "cost": 56.89,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1884,8 +1890,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -75.85,
+     "cost": 75.85,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1902,8 +1908,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -75.85,
+     "cost": 75.85,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1920,8 +1926,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -56.89,
+     "cost": 56.89,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1938,8 +1944,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -56.89,
+     "cost": 56.89,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -1992,8 +1998,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -37.21,
+     "cost": 37.21,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -2028,8 +2034,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -65.75,
+     "cost": 65.75,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -2064,8 +2070,8 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 0.0,
-     "profit": 0.0,
-     "cost": 0.0,
+     "profit": -65.75,
+     "cost": 65.75,
      "costRatio": null,
      "cat": "增值",
      "isReturn": false,
@@ -2082,9 +2088,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 5399.0,
-     "profit": 5699.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 599.0,
+     "cost": 5100.0,
+     "costRatio": 0.9446193739581404,
      "cat": "手机",
      "isReturn": false,
      "isBundle": false
@@ -2100,9 +2106,9 @@
      "discount": 0,
      "discountRate": 0,
      "amount": 2788.0,
-     "profit": 2788.0,
-     "cost": 0.0,
-     "costRatio": 0.0,
+     "profit": 409.0,
+     "cost": 2379.0,
+     "costRatio": 0.853299856527977,
      "cat": "穿戴",
      "isReturn": false,
      "isBundle": false
@@ -2322,10 +2328,10 @@
     "origPrice": 3499.0,
     "discPrice": 0.0,
     "amount": 3499.0,
-    "profit": 3599.0,
-    "gpr": 1.0286,
+    "profit": 499.0,
+    "gpr": 0.1426,
     "so": "100",
-    "cost": 0.0,
+    "cost": 3100.0,
     "emp": "乔玉宇",
     "sku": "01.001.078.001.001",
     "code": "LS028100472612310002",
@@ -2339,10 +2345,10 @@
     "origPrice": 5399.0,
     "discPrice": 0.0,
     "amount": 5399.0,
-    "profit": 5699.0,
-    "gpr": 1.0556,
+    "profit": 599.0,
+    "gpr": 0.1109,
     "so": "300",
-    "cost": 0.0,
+    "cost": 5100.0,
     "emp": "张梅",
     "sku": "01.001.076.001.008",
     "code": "LS028100472612310005",
@@ -2356,10 +2362,10 @@
     "origPrice": 5399.0,
     "discPrice": 0.0,
     "amount": 5399.0,
-    "profit": 5699.0,
-    "gpr": 1.0556,
+    "profit": 599.0,
+    "gpr": 0.1109,
     "so": "300",
-    "cost": 0.0,
+    "cost": 5100.0,
     "emp": "郑元坤C",
     "sku": "01.001.076.001.007",
     "code": "LS028100472612310007",
@@ -2373,10 +2379,10 @@
     "origPrice": 7899.0,
     "discPrice": 0.0,
     "amount": 7899.0,
-    "profit": 8199.0,
-    "gpr": 1.038,
+    "profit": 804.0,
+    "gpr": 0.1018,
     "so": "300",
-    "cost": 0.0,
+    "cost": 7395.0,
     "emp": "乔玉宇",
     "sku": "01.001.077.001.014",
     "code": "LS028100472612310010",
@@ -2441,10 +2447,10 @@
     "origPrice": 2399.0,
     "discPrice": 0.0,
     "amount": 2399.0,
-    "profit": 2399.0,
-    "gpr": 1.0,
+    "profit": 383.0,
+    "gpr": 0.1596,
     "so": "",
-    "cost": 0.0,
+    "cost": 2016.0,
     "emp": "乔玉宇",
     "sku": "01.001.091.002.001",
     "code": "LS028100472612310016",
@@ -2475,10 +2481,10 @@
     "origPrice": 5399.0,
     "discPrice": 0.0,
     "amount": 5399.0,
-    "profit": 5699.0,
-    "gpr": 1.0556,
+    "profit": 512.87,
+    "gpr": 0.095,
     "so": "300",
-    "cost": 0.0,
+    "cost": 5186.13,
     "emp": "张梅",
     "sku": "01.001.076.001.008",
     "code": "LS028100472612310005",
@@ -7544,10 +7550,10 @@
     "origPrice": 2788.0,
     "discPrice": 0.0,
     "amount": 2788.0,
-    "profit": 2788.0,
-    "gpr": 1.0,
+    "profit": 409.0,
+    "gpr": 0.1467,
     "so": "",
-    "cost": 0.0,
+    "cost": 2379.0,
     "emp": "郑元坤C",
     "sku": "08.001.044.003.001",
     "code": "LS028100472612310006",
@@ -7561,10 +7567,10 @@
     "origPrice": 2599.0,
     "discPrice": 0.0,
     "amount": 2599.0,
-    "profit": 2809.0,
-    "gpr": 1.0808,
+    "profit": 460.0,
+    "gpr": 0.177,
     "so": "210",
-    "cost": 0.0,
+    "cost": 2349.0,
     "emp": "张梅",
     "sku": "08.001.042.001.001",
     "code": "LS028100472612310008",
@@ -7578,10 +7584,10 @@
     "origPrice": 3389.0,
     "discPrice": 0.0,
     "amount": 3389.0,
-    "profit": 3599.0,
-    "gpr": 1.062,
+    "profit": 602.84,
+    "gpr": 0.1779,
     "so": "210",
-    "cost": 0.0,
+    "cost": 2996.16,
     "emp": "张梅",
     "sku": "08.001.043.001.001",
     "code": "LS028100472612310009",
@@ -7595,10 +7601,10 @@
     "origPrice": 1588.0,
     "discPrice": 0.0,
     "amount": 1588.0,
-    "profit": 1693.0,
-    "gpr": 1.0661,
+    "profit": 470.0,
+    "gpr": 0.296,
     "so": "105",
-    "cost": 0.0,
+    "cost": 1223.0,
     "emp": "乔玉宇",
     "sku": "08.001.040.002.002",
     "code": "LS028100472612310014",
@@ -8815,10 +8821,10 @@
     "origPrice": 1049.0,
     "discPrice": 0.0,
     "amount": 1049.0,
-    "profit": 1049.0,
-    "gpr": 1.0,
+    "profit": -19.42,
+    "gpr": -0.0185,
     "so": "",
-    "cost": 0.0,
+    "cost": 1068.42,
     "emp": "张梅",
     "sku": "07.001.013.005.003",
     "code": "LS028100472612310017",
@@ -9855,10 +9861,10 @@
     "origPrice": 2788.0,
     "discPrice": 0.0,
     "amount": 2788.0,
-    "profit": 2788.0,
-    "gpr": 1.0,
+    "profit": 409.0,
+    "gpr": 0.1467,
     "so": "",
-    "cost": 0.0,
+    "cost": 2379.0,
     "emp": "郑元坤C",
     "sku": "08.001.044.003.001",
     "code": "LS028100472612310006",
@@ -9872,10 +9878,10 @@
     "origPrice": 2599.0,
     "discPrice": 0.0,
     "amount": 2599.0,
-    "profit": 2809.0,
-    "gpr": 1.0808,
+    "profit": 460.0,
+    "gpr": 0.177,
     "so": "210",
-    "cost": 0.0,
+    "cost": 2349.0,
     "emp": "张梅",
     "sku": "08.001.042.001.001",
     "code": "LS028100472612310008",
@@ -9889,10 +9895,10 @@
     "origPrice": 3389.0,
     "discPrice": 0.0,
     "amount": 3389.0,
-    "profit": 3599.0,
-    "gpr": 1.062,
+    "profit": 602.84,
+    "gpr": 0.1779,
     "so": "210",
-    "cost": 0.0,
+    "cost": 2996.16,
     "emp": "张梅",
     "sku": "08.001.043.001.001",
     "code": "LS028100472612310009",
@@ -9906,10 +9912,10 @@
     "origPrice": 1588.0,
     "discPrice": 0.0,
     "amount": 1588.0,
-    "profit": 1693.0,
-    "gpr": 1.0661,
+    "profit": 470.0,
+    "gpr": 0.296,
     "so": "105",
-    "cost": 0.0,
+    "cost": 1223.0,
     "emp": "乔玉宇",
     "sku": "08.001.040.002.002",
     "code": "LS028100472612310014",
@@ -9923,10 +9929,10 @@
     "origPrice": 1049.0,
     "discPrice": 0.0,
     "amount": 1049.0,
-    "profit": 1049.0,
-    "gpr": 1.0,
+    "profit": -19.42,
+    "gpr": -0.0185,
     "so": "",
-    "cost": 0.0,
+    "cost": 1068.42,
     "emp": "张梅",
     "sku": "07.001.013.005.003",
     "code": "LS028100472612310017",
@@ -11616,10 +11622,10 @@
     "origPrice": 100.0,
     "discPrice": 0.0,
     "amount": 100.0,
-    "profit": 100.0,
-    "gpr": 1.0,
+    "profit": 81.04,
+    "gpr": 0.8104,
     "so": "",
-    "cost": 0.0,
+    "cost": 18.96,
     "emp": "乔玉宇",
     "sku": "15.001.003.040",
     "code": "LS028100472612310010",
@@ -11633,10 +11639,10 @@
     "origPrice": 100.0,
     "discPrice": 0.0,
     "amount": 100.0,
-    "profit": 100.0,
-    "gpr": 1.0,
+    "profit": 83.0,
+    "gpr": 0.83,
     "so": "",
-    "cost": 0.0,
+    "cost": 17.0,
     "emp": "乔玉宇",
     "sku": "15.001.003.097",
     "code": "LS028100472612310010",
@@ -11650,10 +11656,10 @@
     "origPrice": 71.0,
     "discPrice": 0.0,
     "amount": 71.0,
-    "profit": 71.0,
-    "gpr": 1.0,
+    "profit": 68.8,
+    "gpr": 0.969,
     "so": "",
-    "cost": 0.0,
+    "cost": 2.2,
     "emp": "乔玉宇",
     "sku": "15.001.003.069",
     "code": "LS028100472612310013",
@@ -11667,10 +11673,10 @@
     "origPrice": 99.0,
     "discPrice": 0.0,
     "amount": 99.0,
-    "profit": 99.0,
-    "gpr": 1.0,
+    "profit": 61.48,
+    "gpr": 0.621,
     "so": "",
-    "cost": 0.0,
+    "cost": 37.52,
     "emp": "乔玉宇",
     "sku": "15.001.003.099",
     "code": "LS028100472612310013",
@@ -11684,10 +11690,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -37.52,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 37.52,
     "emp": "田蕊",
     "sku": "15.001.003.099",
     "code": "LS028100472612310031",
@@ -11701,10 +11707,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -37.52,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 37.52,
     "emp": "田蕊",
     "sku": "15.001.003.099",
     "code": "LS028100472612310031",
@@ -11718,10 +11724,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -37.52,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 37.52,
     "emp": "田蕊",
     "sku": "15.001.003.099",
     "code": "LS028100472612310031",
@@ -11735,10 +11741,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -34.0,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 34.0,
     "emp": "田蕊",
     "sku": "15.001.003.095",
     "code": "LS028100472612310031",
@@ -11752,10 +11758,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -17.0,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 17.0,
     "emp": "田蕊",
     "sku": "15.001.003.097",
     "code": "LS028100472612310031",
@@ -11769,10 +11775,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -21.16,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 21.16,
     "emp": "田蕊",
     "sku": "15.001.003.098",
     "code": "LS028100472612310031",
@@ -11803,10 +11809,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -56.89,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 56.89,
     "emp": "田蕊",
     "sku": "15.001.003.014",
     "code": "LS028100472612310031",
@@ -11820,10 +11826,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -75.85,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 75.85,
     "emp": "田蕊",
     "sku": "15.001.003.014",
     "code": "LS028100472612310031",
@@ -11837,10 +11843,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -75.85,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 75.85,
     "emp": "田蕊",
     "sku": "15.001.003.014",
     "code": "LS028100472612310031",
@@ -11854,10 +11860,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -56.89,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 56.89,
     "emp": "田蕊",
     "sku": "15.001.003.039",
     "code": "LS028100472612310031",
@@ -11871,10 +11877,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -56.89,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 56.89,
     "emp": "田蕊",
     "sku": "15.001.003.039",
     "code": "LS028100472612310031",
@@ -11922,10 +11928,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -37.21,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 37.21,
     "emp": "田蕊",
     "sku": "09.999.009.079",
     "code": "LS028100472612310031",
@@ -11956,10 +11962,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -65.75,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 65.75,
     "emp": "田蕊",
     "sku": "15.001.003.045",
     "code": "LS028100472612310031",
@@ -11973,10 +11979,10 @@
     "origPrice": 0.0,
     "discPrice": 0.0,
     "amount": 0.0,
-    "profit": 0.0,
+    "profit": -65.75,
     "gpr": null,
     "so": "",
-    "cost": 0.0,
+    "cost": 65.75,
     "emp": "田蕊",
     "sku": "15.001.003.045",
     "code": "LS028100472612310031",
@@ -17349,9 +17355,9 @@
    "origPrice": 3499.0,
    "discPrice": 0.0,
    "amount": 3499.0,
-   "profit": 3599.0,
-   "cost": 0.0,
-   "gpr": 1.0285795941697629,
+   "profit": 499.0,
+   "cost": 3100.0,
+   "gpr": 0.1426121749071163,
    "cat": "手机"
   },
   {
@@ -17394,9 +17400,9 @@
    "origPrice": 7899.0,
    "discPrice": 0.0,
    "amount": 7899.0,
-   "profit": 8199.0,
-   "cost": 0.0,
-   "gpr": 1.0379794910748197,
+   "profit": 804.0,
+   "cost": 7395.0,
+   "gpr": 0.10178503608051652,
    "cat": "手机"
   },
   {
@@ -17424,9 +17430,9 @@
    "origPrice": 100.0,
    "discPrice": 0.0,
    "amount": 100.0,
-   "profit": 100.0,
-   "cost": 0.0,
-   "gpr": 1.0,
+   "profit": 81.04,
+   "cost": 18.96,
+   "gpr": 0.8104,
    "cat": "增值"
   },
   {
@@ -17439,9 +17445,9 @@
    "origPrice": 100.0,
    "discPrice": 0.0,
    "amount": 100.0,
-   "profit": 100.0,
-   "cost": 0.0,
-   "gpr": 1.0,
+   "profit": 83.0,
+   "cost": 17.0,
+   "gpr": 0.83,
    "cat": "增值"
   },
   {
@@ -17514,9 +17520,9 @@
    "origPrice": 71.0,
    "discPrice": 0.0,
    "amount": 71.0,
-   "profit": 71.0,
-   "cost": 0.0,
-   "gpr": 1.0,
+   "profit": 68.8,
+   "cost": 2.2,
+   "gpr": 0.9690140845070422,
    "cat": "增值"
   },
   {
@@ -17529,9 +17535,9 @@
    "origPrice": 99.0,
    "discPrice": 0.0,
    "amount": 99.0,
-   "profit": 99.0,
-   "cost": 0.0,
-   "gpr": 1.0,
+   "profit": 61.48,
+   "cost": 37.52,
+   "gpr": 0.621010101010101,
    "cat": "增值"
   },
   {
@@ -17544,9 +17550,9 @@
    "origPrice": 1588.0,
    "discPrice": 0.0,
    "amount": 1588.0,
-   "profit": 1693.0,
-   "cost": 0.0,
-   "gpr": 1.0661209068010076,
+   "profit": 470.0,
+   "cost": 1223.0,
+   "gpr": 0.2959697732997481,
    "cat": "穿戴"
   },
   {
@@ -17589,9 +17595,9 @@
    "origPrice": 2399.0,
    "discPrice": 0.0,
    "amount": 2399.0,
-   "profit": 2399.0,
-   "cost": 0.0,
-   "gpr": 1.0,
+   "profit": 383.0,
+   "cost": 2016.0,
+   "gpr": 0.15964985410587745,
    "cat": "手机"
   },
   {
@@ -17619,9 +17625,9 @@
    "origPrice": 5399.0,
    "discPrice": 0.0,
    "amount": 5399.0,
-   "profit": 5699.0,
-   "cost": 0.0,
-   "gpr": 1.0555658455269494,
+   "profit": 599.0,
+   "cost": 5100.0,
+   "gpr": 0.11094647156880903,
    "cat": "手机"
   },
   {
@@ -17634,9 +17640,9 @@
    "origPrice": 2599.0,
    "discPrice": 0.0,
    "amount": 2599.0,
-   "profit": 2809.0,
-   "cost": 0.0,
-   "gpr": 1.0808003078106965,
+   "profit": 460.0,
+   "cost": 2349.0,
+   "gpr": 0.17699115044247787,
    "cat": "穿戴"
   },
   {
@@ -17649,9 +17655,9 @@
    "origPrice": 3389.0,
    "discPrice": 0.0,
    "amount": 3389.0,
-   "profit": 3599.0,
-   "cost": 0.0,
-   "gpr": 1.06196518146946,
+   "profit": 602.84,
+   "cost": 2996.16,
+   "gpr": 0.1778813809383299,
    "cat": "穿戴"
   },
   {
@@ -17664,9 +17670,9 @@
    "origPrice": 1049.0,
    "discPrice": 0.0,
    "amount": 1049.0,
-   "profit": 1049.0,
-   "cost": 0.0,
-   "gpr": 1.0,
+   "profit": -19.42,
+   "cost": 1068.42,
+   "gpr": -0.018512869399428027,
    "cat": "音频"
   },
   {
@@ -17694,9 +17700,9 @@
    "origPrice": 5399.0,
    "discPrice": 0.0,
    "amount": 5399.0,
-   "profit": 5699.0,
-   "cost": 0.0,
-   "gpr": 1.0555658455269494,
+   "profit": 512.87,
+   "cost": 5186.13,
+   "gpr": 0.09499351731802186,
    "cat": "手机"
   },
   {
@@ -17724,8 +17730,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -37.52,
+   "cost": 37.52,
    "gpr": null,
    "cat": "增值"
   },
@@ -17739,8 +17745,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -37.52,
+   "cost": 37.52,
    "gpr": null,
    "cat": "增值"
   },
@@ -17754,8 +17760,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -37.52,
+   "cost": 37.52,
    "gpr": null,
    "cat": "增值"
   },
@@ -17769,8 +17775,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -34.0,
+   "cost": 34.0,
    "gpr": null,
    "cat": "增值"
   },
@@ -17784,8 +17790,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -17.0,
+   "cost": 17.0,
    "gpr": null,
    "cat": "增值"
   },
@@ -17799,8 +17805,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -21.16,
+   "cost": 21.16,
    "gpr": null,
    "cat": "增值"
   },
@@ -17829,8 +17835,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -56.89,
+   "cost": 56.89,
    "gpr": null,
    "cat": "增值"
   },
@@ -17844,8 +17850,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -75.85,
+   "cost": 75.85,
    "gpr": null,
    "cat": "增值"
   },
@@ -17859,8 +17865,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -75.85,
+   "cost": 75.85,
    "gpr": null,
    "cat": "增值"
   },
@@ -17874,8 +17880,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -56.89,
+   "cost": 56.89,
    "gpr": null,
    "cat": "增值"
   },
@@ -17889,8 +17895,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -56.89,
+   "cost": 56.89,
    "gpr": null,
    "cat": "增值"
   },
@@ -17934,8 +17940,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -37.21,
+   "cost": 37.21,
    "gpr": null,
    "cat": "增值"
   },
@@ -17964,8 +17970,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -65.75,
+   "cost": 65.75,
    "gpr": null,
    "cat": "增值"
   },
@@ -17994,8 +18000,8 @@
    "origPrice": 0.0,
    "discPrice": 0.0,
    "amount": 0.0,
-   "profit": 0.0,
-   "cost": 0.0,
+   "profit": -65.75,
+   "cost": 65.75,
    "gpr": null,
    "cat": "增值"
   },
@@ -18009,9 +18015,9 @@
    "origPrice": 2788.0,
    "discPrice": 0.0,
    "amount": 2788.0,
-   "profit": 2788.0,
-   "cost": 0.0,
-   "gpr": 1.0,
+   "profit": 409.0,
+   "cost": 2379.0,
+   "gpr": 0.14670014347202295,
    "cat": "穿戴"
   },
   {
@@ -18024,9 +18030,9 @@
    "origPrice": 5399.0,
    "discPrice": 0.0,
    "amount": 5399.0,
-   "profit": 5699.0,
-   "cost": 0.0,
-   "gpr": 1.0555658455269494,
+   "profit": 599.0,
+   "cost": 5100.0,
+   "gpr": 0.11094647156880903,
    "cat": "手机"
   }
  ],
